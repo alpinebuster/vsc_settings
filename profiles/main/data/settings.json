@@ -113,5 +113,7 @@
         "vscode-kubernetes.helm-path-linux": "/home/zzz/.local/state/vs-kubernetes/tools/helm/linux-amd64/helm",
         "vscode-kubernetes.kubectl-path-linux": "/home/zzz/.local/state/vs-kubernetes/tools/kubectl/kubectl"
     },
-    "redhat.telemetry.enabled": false
+    "redhat.telemetry.enabled": false,
+    "workbench.experimental.modernUI": true,
+    "workbench.experimental.modernUIEditorTabStyle": "pill"
 }

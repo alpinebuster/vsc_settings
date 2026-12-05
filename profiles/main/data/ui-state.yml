@@ -1,6 +1,11 @@
-hediet.vscode-drawio: '{"hediet.vscode-drawio.local-storage":{".drawio-config":"{\"language\":\"\",\"customFonts\":[],\"libraries\":\"general\",\"customLibraries\":[\"L.scratchpad\"],\"plugins\":[],\"recentColors\":[],\"formatWidth\":0,\"createTarget\":false,\"pageFormat\":{\"x\":0,\"y\":0,\"width\":850,\"height\":1100},\"search\":true,\"showStartScreen\":true,\"gridColor\":\"#d0d0d0\",\"darkGridColor\":\"#424242\",\"autosave\":true,\"openCounter\":0,\"version\":18,\"unit\":1,\"isRulerOn\":false,\"ui\":\"\"}"}}'
-jeanp413.open-remote-ssh: '{"remoteLocationHistory_v0":{"zzz-proxy":["/home/datum/workspaces/workspace","/home/datum/workspaces/rapier.js","/home/datum/workspaces/JoltPhysics.js","/home/datum/workspaces/JoltPhysics","/home/datum/workspaces/rapier","/home/datum/workspaces/MeshLib","/home/datum/workspaces/synapse","/home/datum/workspaces/vscodium","/home/datum/workspaces/meshsdk","/home/datum/workspaces/ai-stomatology","/home/datum/workspaces/ab","/home/data/workspaces/meshsdk"],"zzz_66-proxy":["/home/data/workspaces/arkime-docker-compose","/home/data/workspaces/darknetta/services/al-service-characterize","/home/data/workspaces/darknetta/al-helm-chart","/home/data/workspaces/darknetta","/home/data/workspaces/blender"],"zzz_66":["/home/data/workspaces/arkime-docker-compose"]}}'
-ms-azuretools.vscode-containers: '{"vscode-containers.activity.overallnoedit":{"lastSession":1754049848513,"currentMonthSessions":1,"totalSessions":20},"containers.settings.migrated":true,"VSCode.ABExp.FeatureData":{"features":["chat.defaultLanguageModel","chat.defaultMode","config.chat.editRequests","config.github.copilot.chat.advanced.enableApplyPatchTool","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffMaxTokens","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffNEntries","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesAbove","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesBelow","config.workbench.secondarySideBar.defaultVisibility","copilotchat.claudeReplaceStringExclusively","copilotchat.enableNesInSettings","copilotchat.geminiReplaceString","copilot_ci","extensions.gallery.useLatestApi","extensions.gallery.useResourceApi","livesharecontinuousaa","mindaroBinariesVersion","msEntraShowUpdateUserFlow","test-ai-12cf","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368:30146709;binariesv615:30325510;6074i472:31201624;copilot_t_ci:31333650;usemplatestapi:31297334;aj953862:31281341;9d2cg352:31346308;usemarketplace:31343026;nesew2to5:31336538;agentclaude:31350858;nes-diff-11:31337487;replacestringexc:31350595;nes-set-on:31351930;6abeh943:31336334;yijiwantestdri0626-t:31336930;0927b901:31350571;ji9b5146:31348712;0cj2b977:31352657;","configs":[{"Id":"vscode","Parameters":{"chat.defaultLanguageModel":"github.copilot-chat/claude-sonnet-4","chat.defaultMode":"agent","config.chat.editRequests":"hover","config.github.copilot.chat.advanced.enableApplyPatchTool":true,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffMaxTokens":1000,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffNEntries":25,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesAbove":2,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesBelow":5,"config.workbench.secondarySideBar.defaultVisibility":"visibleInWorkspace","copilotchat.claudeReplaceStringExclusively":true,"copilotchat.enableNesInSettings":true,"copilotchat.geminiReplaceString":true,"copilot_ci":true,"extensions.gallery.useLatestApi":"marketplace","extensions.gallery.useResourceApi":"marketplace","livesharecontinuousaa":true,"mindaroBinariesVersion":"1.0.20210615.1","msEntraShowUpdateUserFlow":true,"test-ai-12":false,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"vscode-containers.activity.overall":{"lastSession":1754049848752,"currentMonthSessions":1,"totalSessions":20},"vscode-containers.container.newContainerUser":false,"showQuickPick.f3d31d286fb450aaf6a85182628e325970cc05b73125788c6dd841197c7009e6":"d5b2c434e22ad13399977890b6b9dc41acc58298bb09ded1a59c102320d84718","showQuickPick.011ada62b01081290de9658f15511e3e12a7f76f8b3045e6d4fa86e65b18df8a":"acf1de0b7168ac7b4725ffa603e78c38e47cbf7ecdb85c85c833dc756050a092"}'
+dbaeumer.vscode-eslint: '{"noESLintMessageShown":{"workspaces":{"file:///c%3A/Users/rjj/Downloads/workspaces/graphite":true}}}'
+hediet.vscode-drawio: '{"hediet.vscode-drawio.local-storage":{".drawio-config":"{\"language\":\"\",\"customFonts\":[],\"libraries\":\"general\",\"customLibraries\":[\"L.scratchpad\"],\"plugins\":[],\"recentColors\":[],\"formatWidth\":0,\"createTarget\":false,\"pageFormat\":{\"x\":0,\"y\":0,\"width\":850,\"height\":1100},\"search\":true,\"showStartScreen\":true,\"gridColor\":\"#d0d0d0\",\"darkGridColor\":\"#424242\",\"autosave\":true,\"openCounter\":0,\"version\":18,\"unit\":1,\"isRulerOn\":false,\"ui\":\"\"}"},"config":{"totalUsageTimeInSeconds":300,"thisVersionUsageTimeInSeconds":300,"currentVersion":"1.6.6","totalUsageTimeLastAskedForSponsorshipInSeconds":0}}'
+jeanp413.open-remote-ssh: '{"remoteLocationHistory_v0":{"zzz-proxy":["/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/darkflow","/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor","/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer/torch","/home/datum/workspaces/NTLFlowLyzer","/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer/tf","/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer/hypertransformer/pytorch","/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer","/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification","/home/datum/workspaces/arkime","/home/datum/workspaces/arkime-docker-compose","/home/datum/workspaces/as","/home/datum/workspaces/workspace","/home/datum/workspaces/rapier.js","/home/datum/workspaces/JoltPhysics.js","/home/datum/workspaces/JoltPhysics","/home/datum/workspaces/rapier","/home/datum/workspaces/synapse","/home/datum/workspaces/vscodium","/home/datum/workspaces/meshsdk","/home/datum/workspaces/ab"],"zzz_66-proxy":["/home/data/workspaces/workspace/doctoral/anonymity/_code/multicrypted_traffic_analysis","/home/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor","/home/data/workspaces/ja4plus/rust","/home/data/workspaces/ja4plus","/home/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification","/home/data/workspaces/arkime-docker-compose/parsers","/home/data/workspaces/arkime-docker-compose/arkime","/home/data/workspaces/arkime","/home/data/workspaces/arkime-docker-compose"],"zzz_66":["/home/data/workspaces/arkime-docker-compose"],"zzz66-easytier":["/data/workspaces/3mesh/libs/3mesh-rsdk","/data/workspaces/bmesh-rs","/data/workspaces/workspace/doctoral/anonymity/_paper/_papers_collected/_journal_article/encrypted_traffic_representation","/home/zzz/.ssh","/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor","/data/workspaces/802.1x-rpa-opt","/data/workspaces/workspace/doctoral/anonymity/_paper/imbalanced_traffic_classification","/data/workspaces/workspace/doctoral/anonymity/_paper/flash_feature_extraction","/data/workspaces/3mesh/libs/3mesh-sdk/thirdparty/3mbind/deps/cppdecl","/data/workspaces/ab","/data/workspaces/3mesh","/data/workspaces/3mesh/libs/3mesh-sdk/thirdparty/3mbind","/data/workspaces/MeshLib","/data/workspaces/workspace/doctoral/anonymity/_code/multicrypted_traffic_analysis","/data/workspaces/workspace/doctoral/anonymity/_paper/multicrypted_traffic_analysis","/data/workspaces/workspace/doctoral/anonymity/_paper/backbone_traffic_detection","/data/workspaces/flash_feature_extraction","/data/workspaces/thesis","/data/workspaces/scnx-rateman","/data/workspaces/3mesh/libs/3mesh-sdk","/data/workspaces/darkflow","/data/workspaces/synapse","/data/workspaces/workspace/doctoral/anonymity/_paper/_papers_collected/_journal_article","/data/workspaces/workspace/doctoral/_graduation/thesis","/data/workspaces/workspace"],"zzz66":["/home/data/workspaces/802.1x-rpa-opt"],"zzz176-easytier":["/data/workspaces/3mesh/3mesh-editor","/data/workspaces/3mesh","/data/workspace_backup"],"zzz166-easytier":["/data/workspaces/3mesh/3mesh-editor"],"zzz124-easytier":["/home/work/zzz/hypertor"]}}'
+mechatroner.rainbow-csv: '{"dynamic_dialect:/home/data/workspaces/Arkime-SS/arkime/etc/ipv4-address-space.csv":{"delim":",","policy":"quoted_rfc"}}'
+mhutchie.git-graph: '{"lastKnownGitPath":"git"}'
+ms-azuretools.vscode-containers: '{"vscode-containers.activity.overallnoedit":{"lastSession":1754049848513,"currentMonthSessions":1,"totalSessions":20},"containers.settings.migrated":true,"VSCode.ABExp.FeatureData":{"features":["chat.defaultLanguageModel","chat.defaultMode","config.chat.editRequests","config.github.copilot.chat.advanced.enableApplyPatchTool","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffMaxTokens","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffNEntries","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesAbove","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesBelow","config.workbench.secondarySideBar.defaultVisibility","copilotchat.claudeReplaceStringExclusively","copilotchat.enableNesInSettings","copilotchat.geminiReplaceString","copilot_ci","extensions.gallery.useLatestApi","extensions.gallery.useResourceApi","livesharecontinuousaa","mindaroBinariesVersion","msEntraShowUpdateUserFlow","test-ai-12cf","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368:30146709;binariesv615:30325510;6074i472:31201624;copilot_t_ci:31333650;usemplatestapi:31297334;aj953862:31281341;9d2cg352:31346308;usemarketplace:31343026;nesew2to5:31336538;agentclaude:31350858;nes-diff-11:31337487;replacestringexc:31350595;nes-set-on:31351930;6abeh943:31336334;yijiwantestdri0626-t:31336930;0927b901:31350571;ji9b5146:31348712;0cj2b977:31352657;","configs":[{"Id":"vscode","Parameters":{"chat.defaultLanguageModel":"github.copilot-chat/claude-sonnet-4","chat.defaultMode":"agent","config.chat.editRequests":"hover","config.github.copilot.chat.advanced.enableApplyPatchTool":true,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffMaxTokens":1000,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.diffNEntries":25,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesAbove":2,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesBelow":5,"config.workbench.secondarySideBar.defaultVisibility":"visibleInWorkspace","copilotchat.claudeReplaceStringExclusively":true,"copilotchat.enableNesInSettings":true,"copilotchat.geminiReplaceString":true,"copilot_ci":true,"extensions.gallery.useLatestApi":"marketplace","extensions.gallery.useResourceApi":"marketplace","livesharecontinuousaa":true,"mindaroBinariesVersion":"1.0.20210615.1","msEntraShowUpdateUserFlow":true,"test-ai-12":false,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"vscode-containers.activity.overall":{"lastSession":1754049848752,"currentMonthSessions":1,"totalSessions":20},"vscode-containers.container.newContainerUser":false,"showQuickPick.f3d31d286fb450aaf6a85182628e325970cc05b73125788c6dd841197c7009e6":"184b4ffd205fe1cff842fc7892b41445c90de03c8e49e69a912455b24f0865cc","showQuickPick.011ada62b01081290de9658f15511e3e12a7f76f8b3045e6d4fa86e65b18df8a":"1e23ab2bb1860f7ea5735501d74341b136b8ba132fca6ab0f86c968d26b966c8"}'
+ms-azuretools.vscode-docker: '{"isRegistryMigrated":true,"vscode-docker.activity.overallnoedit":{"lastSession":1748307215408,"currentMonthSessions":1,"totalSessions":23},"vscode-docker.activity.overall":{"lastSession":1748307215533,"currentMonthSessions":1,"totalSessions":23},"VSCode.ABExp.FeatureData":{"features":["config.chat.experimental.statusIndicator.enabled","config.chat.setupFromDialog","config.window.experimentalTitleBarStyle","copilot_ci","extensions.gallery.useResourceApi","livesharecontinuousaa","mindaroBinariesVersion","msEntraShowUpdateUserFlow","portForwardingServiceEnabled-development","portForwardingServiceEnabled-production","portForwardingServiceEnabled-staging","shouldUseGrpcService","validate_mi","vscode-docker.aatest","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368:30146709;vscode-docker_aaflight:30153983;vspor879:30202332;vspor708:30202333;vspor363:30204092;binariesv615:30325510;c4g48928:30535728;6074i472:31201624;customenabled:31248079;hdaa2157:31222309;copilot_t_ci:31222730;4gafe986:31271826;usemplatestapi:31297334;7bj51361:31289155;aj953862:31281341;","configs":[{"Id":"vscode","Parameters":{"config.chat.experimental.statusIndicator.enabled":true,"config.chat.setupFromDialog":true,"config.window.experimentalTitleBarStyle":"custom","copilot_ci":true,"extensions.gallery.useResourceApi":"marketplace","livesharecontinuousaa":true,"mindaroBinariesVersion":"1.0.20210615.1","msEntraShowUpdateUserFlow":true,"portForwardingServiceEnabled-development":true,"portForwardingServiceEnabled-production":true,"portForwardingServiceEnabled-staging":true,"shouldUseGrpcService":true,"validate_mi":true,"vscode-docker.aatest":true,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"vscode-docker.container.newContainerUser":false,"showQuickPick.f3d31d286fb450aaf6a85182628e325970cc05b73125788c6dd841197c7009e6":"10e163444d1365c8f7326577c63533df96a676d854fdf835d68a02e2a5e4fe7d","showQuickPick.011ada62b01081290de9658f15511e3e12a7f76f8b3045e6d4fa86e65b18df8a":"fcbe31afe853bc0b220f5fa98e50fd35e202a6754fad8b3a7fa76eaa3b39b672","vscode-docker.migrateToContainerTools.lastShown":1748307215408}'
+ms-python.debugpy: '{"PYTHON_GLOBAL_STORAGE_KEYS":[{"key":"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS","defaultValue":[]}]}'
 ms-python.python: "{\"VSCode.ABExp.FeatureData\":{\"features\":[\"chat.defaultL\
   anguageModel\",\"chat.defaultMode\",\"config.github.copilot.chat.advanced.ena\
   bleReadFileV2\",\"config.github.copilot.chat.advanced.inlineEdits.xtabProvide\
@@ -32,180 +37,395 @@ ms-python.python: "{\"VSCode.ABExp.FeatureData\":{\"features\":[\"chat.defaultL\
   omaticReindexingDelay\":100000000}}]},\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/\
   data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classif\
   ication\":true,\"autoSelectionInterpretersQueriedOnce\":true,\"remoteWorkspac\
-  eFolderKeysForWhichTheCopyIsDone_Key\":[\"/home/data/workspaces/darknetta/ser\
-  vices/al-service-characterize\",\"C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\DARKNET_\
-  TC_SYSTEM\",\"/home/data/workspaces/darknetta\",\"/home/data/workspaces/blend\
-  er\",\"/home/datum/workspaces/synapse\",\"/home/datum/workspaces/ab\",\"/home\
-  /data/workspaces/meshsdk\",\"C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\
-  \\MESHSDK\",\"C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\AI-STOMATOLOGY\
-  \",\"/home/data/workspaces/workspace/doctoral/anonymity/_code/backbone_traffi\
-  c_detection\",\"/home/data/workspaces/meshlib\",\"C:\\\\USERS\\\\RJJ\\\\DOWNL\
-  OADS\\\\WORKSPACES\\\\MESHLIB\",\"/home/data/workspaces/Malcolm\",\"/home/dat\
-  a/workspaces/darknet_tc_system\",\"C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPA\
-  CES\\\\DARKNET_TC_SYSTEM\",\"/home/zzz/deployments/assemblyline\",\"/home/dat\
-  a/workspaces/assemblyline-docker-compose\",\"/home/data/workspaces/ab/server/\
-  chat/python/synapse\",\"/home/data/workspaces/ab\",\"/home/data/workspaces/wo\
-  rkspace\",\"/home/data/workspaces/workspace/doctoral/anonymity/_code/imbalanc\
-  ed_traffic_classification\"],\"isRemoteGlobalSettingCopiedKey\":true,\"SHELL_\
-  INTEGRATION_WORKING_KEY_bash\":true,\"pylanceDefaultPromptMemento\":true,\"PY\
-  THON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace\":true,\"PYTHON_\
-  WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/ab\":true,\"PYTHON_WAS_DISCOVER\
-  Y_TRIGGERED_/home/data/workspaces/ab/server/chat/python/synapse\":true,\"PYTH\
-  ON_ENV_INFO_CACHEv2\":[{\"name\":\"3.10.16\",\"location\":\"/home/zzz/.pyenv/\
-  versions/3.10.16\",\"kind\":\"global-pyenv\",\"executable\":{\"filename\":\"/\
-  home/zzz/.pyenv/versions/3.10.16/bin/python\",\"sysPrefix\":\"/home/zzz/.pyen\
-  v/versions/3.10.16\",\"ctime\":1749112915906,\"mtime\":1749112915906},\"displ\
-  ay\":\"Python 3.10.16 64-bit
-  ('3.10.16')\",\"version\":{\"major\":3,\"minor\":10,\"micro\":16,\"release\":{\
-  \"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.10.16 (main, Jun  5 2025,
-  16:41:33) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"id\":\"/home/\
-  zzz/.pyenv/versions/3.10.16/bin/python\",\"detailedDisplayName\":\"Python
-  3.10.16 64-bit ('3.10.16':
-  pyenv)\"},{\"name\":\"3.11.11\",\"location\":\"/home/zzz/.pyenv/versions/3.11\
-  .11\",\"kind\":\"global-pyenv\",\"executable\":{\"filename\":\"/home/zzz/.pye\
-  nv/versions/3.11.11/bin/python\",\"sysPrefix\":\"/home/zzz/.pyenv/versions/3.\
-  11.11\",\"ctime\":1735023402668,\"mtime\":1734684420794},\"display\":\"Python
-  3.11.11 64-bit
-  ('3.11.11')\",\"version\":{\"major\":3,\"minor\":11,\"micro\":11,\"release\":{\
-  \"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.11.11 (main, Dec 20 2024,
-  17:10:50) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"id\":\"/home/\
-  zzz/.pyenv/versions/3.11.11/bin/python\",\"detailedDisplayName\":\"Python
-  3.11.11 64-bit ('3.11.11':
-  pyenv)\"},{\"name\":\"3.12.8\",\"location\":\"/home/zzz/.pyenv/versions/3.12.8\
-  \",\"kind\":\"global-pyenv\",\"executable\":{\"filename\":\"/home/zzz/.pyenv/\
-  versions/3.12.8/bin/python\",\"sysPrefix\":\"/home/zzz/.pyenv/versions/3.12.8\
-  \",\"ctime\":1735280882532,\"mtime\":1735280882532},\"display\":\"Python
-  3.12.8 64-bit
-  ('3.12.8')\",\"version\":{\"major\":3,\"minor\":12,\"micro\":8,\"release\":{\
-  \"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.8 (main, Dec 27 2024,
-  14:27:46) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"id\":\"/home/\
-  zzz/.pyenv/versions/3.12.8/bin/python\",\"detailedDisplayName\":\"Python
-  3.12.8 64-bit ('3.12.8':
-  pyenv)\"},{\"name\":\"\",\"location\":\"\",\"kind\":\"global-other\",\"execut\
-  able\":{\"filename\":\"/bin/python3\",\"sysPrefix\":\"/usr\",\"ctime\":173528\
-  2812760,\"mtime\":1723120101000},\"display\":\"Python 3.10.12
+  eFolderKeysForWhichTheCopyIsDone_Key\":[\"/home/work/zzz/hypertor\",\"/data/w\
+  orkspaces/3mesh\",\"/data/workspaces/3mesh/3mesh-editor\",\"/data/workspace_b\
+  ackup\",\"/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traf\
+  fic_classification/hypertor\",\"/data/workspaces/fuzz\",\"/data/workspaces\",\
+  \"/home/data/workspaces/workspace/doctoral/anonymity/_paper/multicrypted_traf\
+  fic_analysis\",\"/data/workspaces/802.1x-rpa-opt\",\"C:\\\\USERS\\\\RJJ\\\\DO\
+  WNLOADS\\\\WORKSPACES\\\\3MESH\\\\3MESH-EDITOR\",\"C:\\\\USERS\\\\RJJ\\\\DOWN\
+  LOADS\\\\WORKSPACES\\\\802.1X-RPA-OPT\",\"C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\\
+  WORKSPACES\\\\3MESH\\\\LIBS\\\\3MESH-SDK\",\"/data/workspaces/workspace/docto\
+  ral/anonymity/_code/multicrypted_traffic_analysis\",\"/data/workspaces/worksp\
+  ace\",\"/data/workspaces/scnx-rateman\",\"/data/workspaces/darkflow\",\"/data\
+  /workspaces/synapse\",\"/home/data/workspaces/workspace/doctoral/anonymity/_c\
+  ode/multicrypted_traffic_analysis\",\"/home/data/workspaces/workspace/doctora\
+  l/anonymity/_code/imbalanced_traffic_classification/hypertor\",\"/home/data/w\
+  orkspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classificatio\
+  n/libs/ja4\",\"/home/datum/workspaces/workspace/doctoral/anonymity/_code/imba\
+  lanced_traffic_classification/hypertor\",\"/home/datum/workspaces/workspace/d\
+  octoral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransform\
+  er/torch\",\"/home/datum/workspaces/NTLFlowLyzer\",\"/home/datum/workspaces/w\
+  orkspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/hype\
+  rtransformer/tf\",\"/home/datum/workspaces/workspace/doctoral/anonymity/_code\
+  /imbalanced_traffic_classification/libs/hypertransformer\",\"/home/datum/work\
+  spaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/l\
+  ibs/hypertransformer/hypertransformer/pytorch\",\"/home/datum/workspaces/work\
+  space/doctoral/anonymity/_code/imbalanced_traffic_classification\",\"/home/da\
+  tum/workspaces/workspace\",\"/home/datum/workspaces/arkime-docker-compose\",\
+  \"/home/datum/workspaces/arkime\",\"/home/data/workspaces/arkime-docker-compo\
+  se/parsers\",\"/home/data/workspaces/arkime-docker-compose\",\"/home/data/wor\
+  kspaces/darknetta/services/al-service-characterize\",\"C:\\\\USERS\\\\RJJ\\\\\
+  DOWNLOADS\\\\DARKNET_TC_SYSTEM\",\"/home/data/workspaces/darknetta\",\"/home/\
+  data/workspaces/blender\",\"/home/datum/workspaces/synapse\",\"/home/datum/wo\
+  rkspaces/ab\",\"/home/data/workspaces/meshsdk\",\"C:\\\\USERS\\\\RJJ\\\\DOWNL\
+  OADS\\\\WORKSPACES\\\\MESHSDK\",\"C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPAC\
+  ES\\\\AI-STOMATOLOGY\",\"/home/data/workspaces/workspace/doctoral/anonymity/_\
+  code/backbone_traffic_detection\",\"/home/data/workspaces/meshlib\",\"C:\\\\U\
+  SERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\MESHLIB\",\"/home/data/workspaces/M\
+  alcolm\",\"/home/data/workspaces/darknet_tc_system\",\"C:\\\\USERS\\\\RJJ\\\\\
+  DOWNLOADS\\\\WORKSPACES\\\\DARKNET_TC_SYSTEM\",\"/home/zzz/deployments/assemb\
+  lyline\",\"/home/data/workspaces/assemblyline-docker-compose\",\"/home/data/w\
+  orkspaces/ab/server/chat/python/synapse\",\"/home/data/workspaces/ab\",\"/hom\
+  e/data/workspaces/workspace\",\"/home/data/workspaces/workspace/doctoral/anon\
+  ymity/_code/imbalanced_traffic_classification\"],\"isRemoteGlobalSettingCopie\
+  dKey\":true,\"SHELL_INTEGRATION_WORKING_KEY_bash\":true,\"pylanceDefaultPromp\
+  tMemento\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/worksp\
+  ace\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/ab\":true,\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/ab/server/chat/python/\
+  synapse\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/assembl\
+  yline-docker-compose\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/zzz/deploy\
+  ments/assemblyline\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\
+  \\\\DOWNLOADS\\\\WORKSPACES\\\\DARKNET_TC_SYSTEM\":true,\"PYTHON_WAS_DISCOVER\
+  Y_TRIGGERED_/home/data/workspaces/darknet_tc_system\":true,\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_/home/data/workspaces/Malcolm\":true,\"PYTHON_WAS_DISCOVERY_TR\
+  IGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\MESHLIB\":true,\"PYT\
+  HON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/meshlib\":true,\"PYTHON_WAS\
+  _DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/anonymity/_code\
+  /backbone_traffic_detection\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USE\
+  RS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\AI-STOMATOLOGY\":true,\"PYTHON_WAS_DI\
+  SCOVERY_TRIGGERED_/home/data/workspaces/meshsdk\":true,\"PYTHON_WAS_DISCOVERY\
+  _TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\MESHSDK\":true,\"\
+  SHELL_INTEGRATION_WORKING_KEY_powershell\":true,\"PYTHON_WAS_DISCOVERY_TRIGGE\
+  RED_/home/datum/workspaces/ab\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/d\
+  atum/workspaces/synapse\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/w\
+  orkspaces/workspace\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/worksp\
+  aces/blender\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DO\
+  WNLOADS\\\\DARKNET_TC_SYSTEM\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/da\
+  ta/workspaces/darknetta\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/wo\
+  rkspaces/darknetta/services/al-service-characterize\":true,\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_/home/data/workspaces/arkime-docker-compose\":true,\"PYTHON_WA\
+  S_DISCOVERY_TRIGGERED_/home/data/workspaces/arkime-docker-compose/parsers\":t\
+  rue,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/arkime\":true,\"P\
+  YTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/arkime-docker-compose\":\
+  true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doctor\
+  al/anonymity/_code/imbalanced_traffic_classification\":true,\"PYTHON_WAS_DISC\
+  OVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/anonymity/_code/imb\
+  alanced_traffic_classification/libs/hypertransformer/hypertransformer/pytorch\
+  \":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doc\
+  toral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer\
+  \":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doc\
+  toral/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer\
+  /tf\":true,\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspa\
+  ces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs\
+  /hypertransformer/tf\":\"/home/zzz/.cache/pypoetry/virtualenvs/hypertransform\
+  er-W97wXJWU-py3.11/bin/python\",\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/\
+  workspaces/NTLFlowLyzer\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/w\
+  orkspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classificatio\
+  n/libs/hypertransformer/torch\":true,\"ssh-remote_WORKSPACE_FOLDER_INTERPRETE\
+  R_PATH_/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_t\
+  raffic_classification/libs/hypertransformer/torch\":\"/home/zzz/.cache/pypoet\
+  ry/virtualenvs/hypertransformer-KzfMyn6d-py3.13/bin/python\",\"PYTHON_WAS_DIS\
+  COVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/anonymity/_code/im\
+  balanced_traffic_classification/hypertor\":true,\"PYTHON_WAS_DISCOVERY_TRIGGE\
+  RED_/home/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traff\
+  ic_classification/libs/ja4\":true,\"PYTHON_GLOBAL_STORAGE_KEYS\":[{\"key\":\"\
+  WORKSPACE_FOLDER_INTERPRETER_PATH_/home/work/zzz/hypertor\"},{\"key\":\"PYTHO\
+  N_WAS_DISCOVERY_TRIGGERED_/home/work/zzz/hypertor\",\"defaultValue\":false},{\
+  \"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/work/zzz/hypertor\
+  \"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/3mesh\"},{\
+  \"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/3mesh\",\"defaultVa\
+  lue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/wo\
+  rkspaces/3mesh\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspac\
+  es/3mesh/3mesh-editor\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/work\
+  spaces/3mesh/3mesh-editor\",\"defaultValue\":false},{\"key\":\"ssh-remote_WOR\
+  KSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/3mesh/3mesh-editor\"},{\"key\
+  \":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspace_backup\"},{\"key\":\"P\
+  YTHON_WAS_DISCOVERY_TRIGGERED_/data/workspace_backup\",\"defaultValue\":false\
+  },{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspace_bac\
+  kup\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/workspac\
+  e/doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor\"},{\"k\
+  ey\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/workspace/doctoral/ano\
+  nymity/_code/imbalanced_traffic_classification/hypertor\",\"defaultValue\":fa\
+  lse},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces\
+  /workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor\
+  \"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/fuzz\"},{\"\
+  key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/fuzz\",\"defaultValue\
+  \":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/works\
+  paces/fuzz\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces\"\
+  },{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces\",\"defaultValue\
+  \":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/works\
+  paces\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/w\
+  orkspace/doctoral/anonymity/_paper/multicrypted_traffic_analysis\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/ano\
+  nymity/_paper/multicrypted_traffic_analysis\",\"defaultValue\":false},{\"key\
+  \":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/works\
+  pace/doctoral/anonymity/_paper/multicrypted_traffic_analysis\"},{\"key\":\"WO\
+  RKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/802.1x-rpa-opt\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/802.1x-rpa-opt\",\"defaultV\
+  alue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/w\
+  orkspaces/802.1x-rpa-opt\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\U\
+  SERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\3MESH\\\\3MESH-EDITOR\",\"defaultVa\
+  lue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\RJJ\\\
+  \\DOWNLOADS\\\\WORKSPACES\\\\3MESH\\\\3MESH-EDITOR\"},{\"key\":\"PYTHON_WAS_D\
+  ISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\802.1X-RP\
+  A-OPT\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_\
+  C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\802.1X-RPA-OPT\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\
+  \\\\3MESH\\\\LIBS\\\\3MESH-SDK\",\"defaultValue\":false},{\"key\":\"WORKSPACE\
+  _FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\3ME\
+  SH\\\\LIBS\\\\3MESH-SDK\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data\
+  /workspaces/workspace/doctoral/anonymity/_code/multicrypted_traffic_analysis\
+  \"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/workspace/doct\
+  oral/anonymity/_code/multicrypted_traffic_analysis\",\"defaultValue\":false},{\
+  \"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/works\
+  pace/doctoral/anonymity/_code/multicrypted_traffic_analysis\"},{\"key\":\"WOR\
+  KSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/workspace\"},{\"key\":\"PYTHO\
+  N_WAS_DISCOVERY_TRIGGERED_/data/workspaces/workspace\",\"defaultValue\":false\
+  },{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/wo\
+  rkspace\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/scnx\
+  -rateman\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/scnx-r\
+  ateman\",\"defaultValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTER\
+  PRETER_PATH_/data/workspaces/scnx-rateman\"},{\"key\":\"WORKSPACE_FOLDER_INTE\
+  RPRETER_PATH_/data/workspaces/darkflow\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRI\
+  GGERED_/data/workspaces/darkflow\",\"defaultValue\":false},{\"key\":\"ssh-rem\
+  ote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/darkflow\"},{\"key\":\
+  \"WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/synapse\"},{\"key\":\"PY\
+  THON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/synapse\",\"defaultValue\":fals\
+  e},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/data/workspaces/s\
+  ynapse\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/\
+  workspace/doctoral/anonymity/_code/multicrypted_traffic_analysis\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/ano\
+  nymity/_code/multicrypted_traffic_analysis\",\"defaultValue\":false},{\"key\":\
+  \"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/workspac\
+  e/doctoral/anonymity/_code/multicrypted_traffic_analysis\"},{\"key\":\"WORKSP\
+  ACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/workspace/doctoral/anonymit\
+  y/_code/imbalanced_traffic_classification/hypertor\"},{\"key\":\"PYTHON_WAS_D\
+  ISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/anonymity/_code/i\
+  mbalanced_traffic_classification/hypertor\",\"defaultValue\":false},{\"key\":\
+  \"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/workspac\
+  e/doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor\"},{\"k\
+  ey\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/workspace/doct\
+  oral/anonymity/_code/imbalanced_traffic_classification/libs/ja4\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/ano\
+  nymity/_code/imbalanced_traffic_classification/libs/ja4\",\"defaultValue\":fa\
+  lse},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/works\
+  paces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/li\
+  bs/ja4\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/\
+  workspace/doctoral/anonymity/_code/imbalanced_traffic_classification\"},{\"key\
+  \":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/\
+  anonymity/_code/imbalanced_traffic_classification\",\"defaultValue\":false},{\
+  \"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/\
+  workspace/doctoral/anonymity/_code/imbalanced_traffic_classification\"},{\"key\
+  \":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace/docto\
+  ral/anonymity/_code/imbalanced_traffic_classification/hypertor\"},{\"key\":\"\
+  PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/anon\
+  ymity/_code/imbalanced_traffic_classification/hypertor\",\"defaultValue\":fal\
+  se},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/works\
+  paces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/hy\
+  pertor\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces\
+  /workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/hy\
+  pertransformer/torch\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum\
+  /workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classificat\
+  ion/libs/hypertransformer/torch\",\"defaultValue\":false},{\"key\":\"ssh-remo\
+  te_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace/doctora\
+  l/anonymity/_code/imbalanced_traffic_classification/libs/hypertransformer/tor\
+  ch\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/NTL\
+  FlowLyzer\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces\
+  /NTLFlowLyzer\",\"defaultValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDE\
+  R_INTERPRETER_PATH_/home/datum/workspaces/NTLFlowLyzer\"},{\"key\":\"WORKSPAC\
+  E_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace/doctoral/anonymity\
+  /_code/imbalanced_traffic_classification/libs/hypertransformer/tf\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/an\
+  onymity/_code/imbalanced_traffic_classification/libs/hypertransformer/tf\",\"\
+  defaultValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH\
+  _/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic\
+  _classification/libs/hypertransformer/tf\"},{\"key\":\"WORKSPACE_FOLDER_INTER\
+  PRETER_PATH_/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalan\
+  ced_traffic_classification/libs/hypertransformer\"},{\"key\":\"PYTHON_WAS_DIS\
+  COVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/anonymity/_code/im\
+  balanced_traffic_classification/libs/hypertransformer\",\"defaultValue\":fals\
+  e},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/worksp\
+  aces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/lib\
+  s/hypertransformer\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datu\
+  m/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classifica\
+  tion/libs/hypertransformer/hypertransformer/pytorch\"},{\"key\":\"PYTHON_WAS_\
+  DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/anonymity/_code\
+  /imbalanced_traffic_classification/libs/hypertransformer/hypertransformer/pyt\
+  orch\",\"defaultValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPR\
+  ETER_PATH_/home/datum/workspaces/workspace/doctoral/anonymity/_code/imbalance\
+  d_traffic_classification/libs/hypertransformer/hypertransformer/pytorch\"},{\
+  \"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\W\
+  ORKSPACES\\\\MESHSDK\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_IN\
+  TERPRETER_PATH_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\MESHSDK\"},{\
+  \"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace/\
+  doctoral/anonymity/_code/imbalanced_traffic_classification\"},{\"key\":\"PYTH\
+  ON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/workspace/doctoral/anonymit\
+  y/_code/imbalanced_traffic_classification\",\"defaultValue\":false},{\"key\":\
+  \"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspa\
+  ce/doctoral/anonymity/_code/imbalanced_traffic_classification\"},{\"key\":\"W\
+  ORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace\"},{\"key\":\
+  \"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/arkime-docker-comp\
+  ose\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/arkim\
+  e-docker-compose\",\"defaultValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FO\
+  LDER_INTERPRETER_PATH_/home/datum/workspaces/arkime-docker-compose\"},{\"key\
+  \":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/arkime\"},{\"key\
+  \":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/arkime\",\"default\
+  Value\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/\
+  datum/workspaces/arkime\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home\
+  /data/workspaces/arkime-docker-compose/parsers\"},{\"key\":\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_/home/data/workspaces/arkime-docker-compose/parsers\",\"defaul\
+  tValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home\
+  /data/workspaces/arkime-docker-compose/parsers\"},{\"key\":\"WORKSPACE_FOLDER\
+  _INTERPRETER_PATH_/home/data/workspaces/arkime-docker-compose\"},{\"key\":\"P\
+  YTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/arkime-docker-compose\",\
+  \"defaultValue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PA\
+  TH_/home/data/workspaces/arkime-docker-compose\"},{\"key\":\"WORKSPACE_FOLDER\
+  _INTERPRETER_PATH_/home/data/workspaces/darknetta/services/al-service-charact\
+  erize\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/dark\
+  netta/services/al-service-characterize\",\"defaultValue\":false},{\"key\":\"s\
+  sh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/darknetta/s\
+  ervices/al-service-characterize\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PA\
+  TH_/home/data/workspaces/darknetta\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGER\
+  ED_/home/data/workspaces/darknetta\",\"defaultValue\":false},{\"key\":\"ssh-r\
+  emote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/darknetta\"},{\
+  \"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\D\
+  ARKNET_TC_SYSTEM\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERP\
+  RETER_PATH_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\DARKNET_TC_SYSTEM\"},{\"key\":\
+  \"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/blender\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/blender\",\"defaultVal\
+  ue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/dat\
+  a/workspaces/blender\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum\
+  /workspaces/workspace\",\"defaultValue\":false},{\"key\":\"ssh-remote_WORKSPA\
+  CE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace\"},{\"key\":\"WOR\
+  KSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/synapse\"},{\"key\":\"P\
+  YTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/synapse\",\"defaultValue\
+  \":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum\
+  /workspaces/synapse\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/dat\
+  um/workspaces/ab\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/wor\
+  kspaces/ab\",\"defaultValue\":false},{\"key\":\"SHELL_INTEGRATION_WORKING_KEY\
+  _bash\"},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/\
+  workspaces/ab\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspa\
+  ces/workspace\",\"defaultValue\":false},{\"key\":\"PYTHON_ENV_INFO_CACHEv2\",\
+  \"defaultValue\":[]},{\"key\":\"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS\",\"defa\
+  ultValue\":[]},{\"key\":\"SHELL_INTEGRATION_WORKING_KEY_other\"},{\"key\":\"s\
+  sh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/workspace\"\
+  },{\"key\":\"preferredGlobalPyInterpreter\"},{\"key\":\"VSCode.ABExp.FeatureD\
+  ata\",\"defaultValue\":{\"features\":[]}},{\"key\":\"isRemoteGlobalSettingCop\
+  iedKey\",\"defaultValue\":false},{\"key\":\"remoteWorkspaceFolderKeysForWhich\
+  TheCopyIsDone_Key\",\"defaultValue\":[]},{\"key\":\"WORKSPACE_FOLDER_INTERPRE\
+  TER_PATH_/home/data/workspaces/meshsdk\"},{\"key\":\"autoSelectionInterpreter\
+  sQueriedOnce\"}],\"PYTHON_ENV_INFO_CACHEv2\":[{\"name\":\"\",\"location\":\"/\
+  \",\"kind\":\"global-other\",\"executable\":{\"filename\":\"/bin/python3\",\"\
+  sysPrefix\":\"/usr\",\"ctime\":1757469361460,\"mtime\":1723120101000},\"displ\
+  ay\":\"Python 3.10.12
   64-bit\",\"version\":{\"major\":3,\"minor\":10,\"micro\":12,\"release\":{\"le\
   vel\":\"final\",\"serial\":0},\"sysVersion\":\"3.10.12 (main, Aug 15 2025,
   14:32:43) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[\"path env
-  var\"],\"id\":\"/bin/python3\",\"detailedDisplayName\":\"Python 3.10.12
-  64-bit\"},{\"name\":\"\",\"location\":\"\",\"kind\":\"global-other\",\"execut\
-  able\":{\"filename\":\"/bin/python3.12\",\"sysPrefix\":\"/usr\",\"ctime\":174\
-  9209026927,\"mtime\":1749027378000},\"display\":\"Python 3.12.11
-  64-bit\",\"version\":{\"major\":3,\"minor\":12,\"micro\":11,\"release\":{\"le\
-  vel\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.11 (main, Jun  4 2025,
-  08:56:18) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[\"path env
-  var\"],\"id\":\"/bin/python3.12\",\"detailedDisplayName\":\"Python 3.12.11
+  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"id\":\"/bin/p\
+  ython3\",\"detailedDisplayName\":\"Python 3.10.12
   64-bit\"},{\"name\":\"\",\"location\":\"\",\"kind\":\"global-other\",\"execut\
   able\":{\"filename\":\"/usr/bin/python3\",\"sysPrefix\":\"/usr\",\"ctime\":17\
-  35282812760,\"mtime\":1723120101000},\"display\":\"Python 3.10.12
-  64-bit\",\"version\":{\"major\":3,\"minor\":10,\"micro\":12,\"release\":{\"le\
-  vel\":\"final\",\"serial\":0},\"sysVersion\":\"3.10.12 (main, Aug 15 2025,
-  14:32:43) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[\"path env
-  var\"],\"id\":\"/usr/bin/python3\",\"detailedDisplayName\":\"Python 3.10.12
-  64-bit\"},{\"name\":\"\",\"location\":\"\",\"kind\":\"global-other\",\"execut\
-  able\":{\"filename\":\"/usr/bin/python3.12\",\"sysPrefix\":\"/usr\",\"ctime\"\
-  :1749209026927,\"mtime\":1749027378000},\"display\":\"Python 3.12.11
-  64-bit\",\"version\":{\"major\":3,\"minor\":12,\"micro\":11,\"release\":{\"le\
-  vel\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.11 (main, Jun  4 2025,
-  08:56:18) [GCC
-  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[\"path env
-  var\"],\"id\":\"/usr/bin/python3.12\",\"detailedDisplayName\":\"Python 3.12.11
-  64-bit\"}],\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/assemblylin\
-  e-docker-compose\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/zzz/deployment\
-  s/assemblyline\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\\
-  DOWNLOADS\\\\WORKSPACES\\\\DARKNET_TC_SYSTEM\":true,\"PYTHON_WAS_DISCOVERY_TR\
-  IGGERED_/home/data/workspaces/darknet_tc_system\":true,\"PYTHON_WAS_DISCOVERY\
-  _TRIGGERED_/home/data/workspaces/Malcolm\":true,\"PYTHON_WAS_DISCOVERY_TRIGGE\
-  RED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\MESHLIB\":true,\"PYTHON_\
-  WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/meshlib\":true,\"PYTHON_WAS_DIS\
-  COVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/anonymity/_code/bac\
-  kbone_traffic_detection\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
-  \\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\AI-STOMATOLOGY\":true,\"PYTHON_WAS_DISCOV\
-  ERY_TRIGGERED_/home/data/workspaces/meshsdk\":true,\"PYTHON_WAS_DISCOVERY_TRI\
-  GGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\MESHSDK\":true,\"SHEL\
-  L_INTEGRATION_WORKING_KEY_powershell\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_\
-  /home/datum/workspaces/ab\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum\
-  /workspaces/synapse\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/works\
-  paces/workspace\":true,\"PYTHON_GLOBAL_STORAGE_KEYS\":[{\"key\":\"WORKSPACE_F\
-  OLDER_INTERPRETER_PATH_/home/data/workspaces/darknetta/services/al-service-ch\
-  aracterize\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces\
-  /darknetta/services/al-service-characterize\",\"defaultValue\":false},{\"key\
-  \":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/darkn\
-  etta/services/al-service-characterize\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRE\
-  TER_PATH_/home/data/workspaces/darknetta\"},{\"key\":\"PYTHON_WAS_DISCOVERY_T\
-  RIGGERED_/home/data/workspaces/darknetta\",\"defaultValue\":false},{\"key\":\
-  \"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/darknetta\
-  \"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\
-  \\\\DARKNET_TC_SYSTEM\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_I\
-  NTERPRETER_PATH_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\DARKNET_TC_SYSTEM\"},{\"key\
-  \":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/blender\"},{\"key\
-  \":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/blender\",\"default\
-  Value\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/\
-  data/workspaces/blender\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/da\
-  tum/workspaces/workspace\",\"defaultValue\":false},{\"key\":\"ssh-remote_WORK\
-  SPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/workspace\"},{\"key\":\"\
-  WORKSPACE_FOLDER_INTERPRETER_PATH_/home/datum/workspaces/synapse\"},{\"key\":\
-  \"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/workspaces/synapse\",\"defaultVa\
-  lue\":false},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/da\
-  tum/workspaces/synapse\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_/home/\
-  datum/workspaces/ab\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/datum/\
-  workspaces/ab\",\"defaultValue\":false},{\"key\":\"SHELL_INTEGRATION_WORKING_\
-  KEY_bash\"},{\"key\":\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/dat\
-  um/workspaces/ab\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/work\
-  spaces/workspace\",\"defaultValue\":false},{\"key\":\"PYTHON_ENV_INFO_CACHEv2\
-  \",\"defaultValue\":[]},{\"key\":\"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS\",\"d\
-  efaultValue\":[]},{\"key\":\"SHELL_INTEGRATION_WORKING_KEY_other\"},{\"key\":\
-  \"ssh-remote_WORKSPACE_FOLDER_INTERPRETER_PATH_/home/data/workspaces/workspace\
-  \"},{\"key\":\"preferredGlobalPyInterpreter\"},{\"key\":\"VSCode.ABExp.Featur\
-  eData\",\"defaultValue\":{\"features\":[]}},{\"key\":\"isRemoteGlobalSettingC\
-  opiedKey\",\"defaultValue\":false},{\"key\":\"remoteWorkspaceFolderKeysForWhi\
-  chTheCopyIsDone_Key\",\"defaultValue\":[]},{\"key\":\"WORKSPACE_FOLDER_INTERP\
-  RETER_PATH_/home/data/workspaces/meshsdk\"},{\"key\":\"autoSelectionInterpret\
-  ersQueriedOnce\"}],\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/ble\
-  nder\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\
-  \\DARKNET_TC_SYSTEM\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/worksp\
-  aces/darknetta\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/\
-  darknetta/services/al-service-characterize\":true}"
+  94981903693,\"mtime\":1774086400000},\"display\":\"Python 3.14.4
+  64-bit\",\"version\":{\"major\":3,\"minor\":14,\"micro\":4,\"release\":{\"lev\
+  el\":\"final\",\"serial\":0},\"sysVersion\":\"3.14.4 (main, Aug 20 2026,
+  10:41:58) [GCC
+  15.2.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[\"path env
+  var\"],\"id\":\"/usr/bin/python3\",\"detailedDisplayName\":\"Python 3.14.4
+  64-bit\"},{\"name\":\"hypertor-37TaftVK-py3.12\",\"location\":\"/home/zhangqi\
+  ang/.cache/pypoetry/virtualenvs/hypertor-37TaftVK-py3.12\",\"kind\":\"poetry\
+  \",\"executable\":{\"filename\":\"/home/zhangqiang/.cache/pypoetry/virtualenv\
+  s/hypertor-37TaftVK-py3.12/bin/python\",\"sysPrefix\":\"/home/zhangqiang/.cac\
+  he/pypoetry/virtualenvs/hypertor-37TaftVK-py3.12\",\"ctime\":1795605015942,\"\
+  mtime\":1795605015942},\"searchLocation\":{\"$mid\":1,\"fsPath\":\"/home/work\
+  /zzz/hypertor\",\"path\":\"/home/work/zzz/hypertor\",\"scheme\":\"vscode-remo\
+  te\"},\"display\":\"Python 3.12.13
+  ('hypertor-37TaftVK-py3.12')\",\"version\":{\"major\":3,\"minor\":12,\"micro\
+  \":13,\"release\":{\"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.13
+  (main, Apr 30 2026, 15:00:18) [GCC
+  11.4.0]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"type\":\"Virt\
+  ual\",\"id\":\"/home/zhangqiang/.cache/pypoetry/virtualenvs/hypertor-37TaftVK\
+  -py3.12/bin/python\",\"detailedDisplayName\":\"Python 3.12.13
+  ('hypertor-37TaftVK-py3.12':
+  Poetry)\"}],\"PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/\
+  doctoral/anonymity/_code/imbalanced_traffic_classification/hypertor\":true,\"\
+  PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/anony\
+  mity/_code/multicrypted_traffic_analysis\":true,\"PYTHON_WAS_DISCOVERY_TRIGGE\
+  RED_/data/workspaces/synapse\":true,\"ssh-remote_WORKSPACE_FOLDER_INTERPRETER\
+  _PATH_/data/workspaces/synapse\":\"/home/zzz/.cache/pypoetry/virtualenvs/matr\
+  ix-synapse-TrQgWFyn-py3.12/bin/python\",\"PYTHON_WAS_DISCOVERY_TRIGGERED_/dat\
+  a/workspaces/darkflow\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspace\
+  s/scnx-rateman\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/works\
+  pace\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/workspace/docto\
+  ral/anonymity/_code/multicrypted_traffic_analysis\":true,\"PYTHON_WAS_DISCOVE\
+  RY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\3MESH\\\\LIBS\\\
+  \\3MESH-SDK\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\RJJ\\\\DOW\
+  NLOADS\\\\WORKSPACES\\\\802.1X-RPA-OPT\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERE\
+  D_C:\\\\USERS\\\\RJJ\\\\DOWNLOADS\\\\WORKSPACES\\\\3MESH\\\\3MESH-EDITOR\":tr\
+  ue,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/802.1x-rpa-opt\":true,\"\
+  PYTHON_WAS_DISCOVERY_TRIGGERED_/home/data/workspaces/workspace/doctoral/anony\
+  mity/_paper/multicrypted_traffic_analysis\":true,\"PYTHON_WAS_DISCOVERY_TRIGG\
+  ERED_/data/workspaces\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspace\
+  s/fuzz\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/data/workspaces/workspace/doc\
+  toral/anonymity/_code/imbalanced_traffic_classification/hypertor\":true,\"PYT\
+  HON_WAS_DISCOVERY_TRIGGERED_/data/workspace_backup\":true,\"PYTHON_WAS_DISCOV\
+  ERY_TRIGGERED_/data/workspaces/3mesh/3mesh-editor\":true,\"PYTHON_WAS_DISCOVE\
+  RY_TRIGGERED_/data/workspaces/3mesh\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_/\
+  home/work/zzz/hypertor\":true}"
+ms-vscode.cmake-tools: '{"/home/data/workspaces/toractiveVariantSettings":[["buildType","debug"]],"VSCode.ABExp.FeatureData":{"features":["chat.defaultLanguageModel","chat.defaultMode","config.github.copilot.chat.advanced.enableReadFileV2","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesAbove","config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesBelow","config.workbench.secondarySideBar.defaultVisibility","copilotchat.enableNesInSettings","copilotchat.geminiReplaceString","copilotchat.hiddenModelBEditTool","copilot_ci","extensions.gallery.useResourceApi","livesharecontinuousaa","mindaroBinariesVersion","test-ai-12cf","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368:30146709;binariesv615:30325510;copilot_t_ci:31333650;usemplatestapi:31297334;aj953862:31281341;nesew2to5:31336538;agentclaude:31350858;nes-set-on:31351930;6abeh943:31336334;0927b901:31350571;0cj2b977:31352657;0574c672:31362109;3efgi100_wstrepl:31374188;","configs":[{"Id":"vscode","Parameters":{"chat.defaultLanguageModel":"github.copilot-chat/claude-sonnet-4","chat.defaultMode":"agent","config.github.copilot.chat.advanced.enableReadFileV2":true,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesAbove":2,"config.github.copilot.chat.advanced.inlineEdits.xtabProvider.nLinesBelow":5,"config.workbench.secondarySideBar.defaultVisibility":"visibleInWorkspace","copilotchat.enableNesInSettings":true,"copilotchat.geminiReplaceString":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilot_ci":true,"extensions.gallery.useResourceApi":"marketplace","livesharecontinuousaa":true,"mindaroBinariesVersion":"1.0.20210615.1","test-ai-12":false,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"kitsVersionSaved":2,"/home/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classificationactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/workspaceactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/arkimeactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\ai-stomatologyactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\geogramactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/geogramactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\meshlibactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\imgui-jsactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/as-meshactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/ai-stomatology/libs/as-mesh/asmeshactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/ai-stomatologyactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/meshlibactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\ai-stomatology\\libs\\as-meshactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/meshsdkactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\meshsdkactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/meshsdkactiveKitName":"Clang
+  18.1.3
+  x86_64-pc-linux-gnu","/home/datum/workspaces/ai-stomatologyactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/meshsdkactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/MeshLibactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/JoltPhysicsactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/JoltPhysics.jsactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/workspaceactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/blenderactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\asactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/asactiveVariantSettings":[["buildType","debug"]],"/home/datum/workspaces/arkimeactiveVariantSettings":[["buildType","debug"]],"/home/data/workspaces/workspace/doctoral/anonymity/_code/imbalanced_traffic_classification/libs/ja4activeVariantSettings":[["buildType","debug"]],"/home/data/workspaces/ja4plusactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\3meshactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\rjj\\Downloads\\workspaces\\802.1x-rpa-optactiveVariantSettings":[["buildType","debug"]],"/data/workspaces/3mesh/libs/3mesh-sdk/thirdparty/3mbindactiveVariantSettings":[["buildType","debug"]],"/data/workspaces/3meshactiveVariantSettings":[["buildType","debug"]],"/data/workspaces/802.1x-rpa-optactiveVariantSettings":[["buildType","debug"]],"/data/workspacesactiveVariantSettings":[["buildType","debug"]]}'
+redhat.vscode-yaml: '{"json-schema-key":{"https://raw.githubusercontent.com/compose-spec/compose-go/master/schema/compose-spec.json":{"eTag":"W/\"a55f2c5b879f8153194228c26a4466df5c951bf072647cf2635ce85bfb48b1de\"","schemaPath":"/home/zzz/.vscodium-server/data/User/globalStorage/redhat.vscode-yaml/schemas_cache/34be3ed6ba3f080e978bcd1d6a0ce52e"},"https://www.schemastore.org/github-workflow.json":{"eTag":"W/\"6ae52ee1-1cf49\"","schemaPath":"/home/zzz/.vscodium-server/data/User/globalStorage/redhat.vscode-yaml/schemas_cache/00db8df54019c8e656b5f465c5efa835"}}}'
 streetsidesoftware.code-spell-checker: '{"showDecorations":true}'
-workbench.activity.pinnedViewlets2: '[{"id":"workbench.view.explorer","pinned":true,"visible":false,"order":0},{"id":"workbench.view.search","pinned":true,"visible":false,"order":1},{"id":"workbench.view.scm","pinned":true,"visible":false,"order":2},{"id":"workbench.view.debug","pinned":true,"visible":false,"order":3},{"id":"workbench.view.extensions","pinned":true,"visible":false,"order":4},{"id":"workbench.view.remote","pinned":true,"visible":false,"order":4},{"id":"workbench.view.extension.python","pinned":true,"visible":false,"order":14},{"id":"workbench.view.extension.containersView","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.kubernetesView","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.github-pull-requests","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.cmake-view","pinned":true,"visible":false,"order":15},{"id":"workbench.view.extension.hexExplorer","pinned":true,"visible":false,"order":16},{"id":"workbench.view.extension.makefile__viewContainer","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.githd-explorer","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.references-view","pinned":true,"visible":false,"order":7},{"id":"workbench.view.extension.rustSyntaxTreeContainer","pinned":true,"visible":false,"order":19},{"id":"workbench.view.extension.sqltoolsActivityBarContainer","pinned":true,"visible":false,"order":25},{"id":"workbench.view.extension.todo-tree-container","pinned":true,"visible":false,"order":18},{"id":"workbench.view.extension.github-actions","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.cl_eide_view","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.github-pull-request","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.gitlab-duo","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.gitlab-workflow","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.dockerView","pinned":true,"visible":false,"order":15},{"id":"workbench.view.extension.data-wrangler-primary","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.latex-workshop-activitybar","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.cspell-info-explorer","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.cspell-regexp-explorer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.taskActivity","pinned":true,"visible":false,"order":28},{"id":"workbench.view.extension.copilot-chat","pinned":true,"visible":false,"order":8},{"id":"workbench.view.sync","pinned":true,"visible":false},{"id":"workbench.view.extension.test","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.package-explorer","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.liveshare","pinned":true,"visible":false,"order":14},{"id":"workbench.view.extension.bookmarks","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.mongoDB","pinned":true,"visible":false,"order":20},{"id":"workbench.view.extension.chatgpt-vscode-view-container","pinned":true,"visible":false,"order":16},{"id":"workbench.view.extension.jupyter","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.sftp","pinned":true,"visible":false,"order":26},{"id":"workbench.view.extension.workspaceViewer","pinned":true,"visible":false,"order":24},{"id":"workbench.view.extension.gitlens","pinned":false,"visible":false,"order":25},{"id":"workbench.view.extension.gitlensInspect","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.gitlensPatch","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.tabnine","pinned":true,"visible":false,"order":26},{"id":"workbench.view.extension.codeium","pinned":true,"visible":false,"order":9},{"id":"workbench.panel.chatSidebar","pinned":true,"visible":false,"order":100},{"id":"userDataProfiles","pinned":true,"visible":false},{"id":"workbench.view.editSessions","pinned":true,"visible":false},{"id":"workbench.view.extension.cspell-explorer","pinned":true,"visible":false,"order":25}]'
+vadimcn.vscode-lldb: '{"lastLaunchedVersion":"1.12.3"}'
+Vue.volar: '{"vue-welcome":"3.0.6","vue.welcome":"3.1.0"}'
+workbench.activity.pinnedViewlets2: '[{"id":"workbench.view.explorer","pinned":true,"visible":false,"order":0},{"id":"workbench.view.search","pinned":true,"visible":false,"order":1},{"id":"workbench.view.chat.sessions","pinned":true,"visible":false,"order":6},{"id":"workbench.view.voiceTranscriptsContainer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.python","pinned":true,"visible":false,"order":12},{"id":"workbench.views.service.sidebar.50570e7a-687d-40af-b3a2-5eaa469e7675","pinned":true,"visible":false},{"id":"workbench.view.scm","pinned":true,"visible":false,"order":2},{"id":"workbench.view.debug","pinned":true,"visible":false,"order":3},{"id":"workbench.view.extensions","pinned":true,"visible":false,"order":4},{"id":"workbench.view.remote","pinned":true,"visible":false,"order":4},{"id":"workbench.view.extension.containersView","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.kubernetesView","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.github-pull-requests","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.cmake-view","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.hexExplorer","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.makefile__viewContainer","pinned":true,"visible":false,"order":14},{"id":"workbench.view.extension.githd-explorer","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.references-view","pinned":true,"visible":false,"order":7},{"id":"workbench.view.extension.rustSyntaxTreeContainer","pinned":true,"visible":false,"order":16},{"id":"workbench.view.extension.sqltoolsActivityBarContainer","pinned":true,"visible":false,"order":25},{"id":"workbench.view.extension.todo-tree-container","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.github-actions","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.cl_eide_view","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.github-pull-request","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.gitlab-duo","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.gitlab-workflow","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.dockerView","pinned":true,"visible":false,"order":15},{"id":"workbench.view.extension.data-wrangler-primary","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.latex-workshop-activitybar","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.cspell-info-explorer","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.cspell-regexp-explorer","pinned":true,"visible":false,"order":18},{"id":"workbench.view.extension.taskActivity","pinned":true,"visible":false,"order":28},{"id":"workbench.view.extension.copilot-chat","pinned":true,"visible":false,"order":8},{"id":"workbench.view.sync","pinned":true,"visible":false},{"id":"workbench.view.extension.test","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.package-explorer","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.liveshare","pinned":true,"visible":false,"order":14},{"id":"workbench.view.extension.bookmarks","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.mongoDB","pinned":true,"visible":false,"order":20},{"id":"workbench.view.extension.chatgpt-vscode-view-container","pinned":true,"visible":false,"order":16},{"id":"workbench.view.extension.jupyter","pinned":true,"visible":false,"order":15},{"id":"workbench.view.extension.sftp","pinned":true,"visible":false,"order":26},{"id":"workbench.view.extension.workspaceViewer","pinned":true,"visible":false,"order":24},{"id":"workbench.view.extension.gitlens","pinned":false,"visible":false,"order":25},{"id":"workbench.view.extension.gitlensInspect","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.gitlensPatch","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.tabnine","pinned":true,"visible":false,"order":26},{"id":"workbench.view.extension.codeium","pinned":true,"visible":false,"order":9},{"id":"workbench.panel.chatSidebar","pinned":true,"visible":false,"order":100},{"id":"userDataProfiles","pinned":true,"visible":false},{"id":"workbench.view.editSessions","pinned":true,"visible":false},{"id":"workbench.view.extension.cspell-explorer","pinned":true,"visible":false,"order":25}]'
 workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   \"themeIcon\":{\"id\":\"explorer-view-icon\"},\"name\":\"Explorer\",\"isBuilt\
-  in\":true,\"views\":[{},{},{},{\"when\":\"timelineHasProvider\"},{\"when\":\"\
-  npm:showScriptExplorer\"}]},{\"id\":\"workbench.view.search\",\"themeIcon\":{\
-  \"id\":\"search-view-icon\"},\"name\":\"Search\",\"isBuiltin\":true,\"views\"\
-  :[{}]},{\"id\":\"workbench.view.scm\",\"themeIcon\":{\"id\":\"source-control-\
-  view-icon\"},\"name\":\"Source
+  in\":true,\"views\":[{},{},{},{},{\"when\":\"npm:showScriptExplorer\"},{\"when\
+  \":\"clangd.typeHierarchyVisible\"},{\"when\":\"clangd.memoryUsage.hasData\"}\
+  ,{\"when\":\"clangd.ast.hasData\"},{\"when\":\"config.rust-analyzer.showDepen\
+  denciesExplorer &&
+  inRustProject\"}]},{\"id\":\"workbench.view.search\",\"themeIcon\":{\"id\":\"\
+  search-view-icon\"},\"name\":\"Search\",\"isBuiltin\":true,\"views\":[]},{\"id\
+  \":\"workbench.view.chat.sessions\",\"name\":\"Agent
+  Sessions\",\"isBuiltin\":false},{\"id\":\"workbench.view.voiceTranscriptsCont\
+  ainer\",\"themeIcon\":{\"id\":\"voice-transcripts-view-icon\"},\"name\":\"Voi\
+  ce
+  Transcripts\",\"isBuiltin\":true,\"views\":[{\"when\":\"voiceTranscripts.show\
+  View\"}]},{\"id\":\"workbench.view.extension.python\",\"name\":\"Python\",\"i\
+  sBuiltin\":false},{\"id\":\"workbench.views.service.sidebar.50570e7a-687d-40a\
+  f-b3a2-5eaa469e7675\",\"themeIcon\":{\"id\":\"search-view-icon\"},\"name\":\"\
+  Search\",\"isBuiltin\":true,\"views\":[{}]},{\"id\":\"workbench.view.scm\",\"\
+  themeIcon\":{\"id\":\"source-control-view-icon\"},\"name\":\"Source
   Control\",\"isBuiltin\":true,\"views\":[{\"when\":\"scm.providerCount &&
-  scm.providerCount != '0'\"},{},{\"when\":\"scm.historyProviderCount &&
-  scm.historyProviderCount !=
-  '0'\"}]},{\"id\":\"workbench.view.debug\",\"themeIcon\":{\"id\":\"run-view-ic\
-  on\"},\"name\":\"Run and
+  scm.providerCount !=
+  '0'\"},{}]},{\"id\":\"workbench.view.debug\",\"themeIcon\":{\"id\":\"run-view\
+  -icon\"},\"name\":\"Run and
   Debug\",\"isBuiltin\":true,\"views\":[{\"when\":\"debugUx ==
   'simple'\"},{\"when\":\"debugUx == 'default'\"},{\"when\":\"debugUx ==
   'default'\"},{\"when\":\"debugUx ==
   'default'\"},{\"when\":\"loadedScriptsSupported && debugUx ==
   'default'\"},{\"when\":\"breakpointsExist || hasDebugged || debugUx ==
   'default'\"},{\"when\":\"debugType == 'pwa-chrome' || debugType ==
+  'pwa-editor-browser' || debugType ==
   'pwa-msedge'\"},{\"when\":\"jsDebugHasExcludedCallers && debugType ==
   'node-terminal' || jsDebugHasExcludedCallers && debugType == 'pwa-chrome' ||
+  jsDebugHasExcludedCallers && debugType == 'pwa-editor-browser' ||
   jsDebugHasExcludedCallers && debugType == 'pwa-extensionHost' ||
   jsDebugHasExcludedCallers && debugType == 'pwa-msedge' ||
   jsDebugHasExcludedCallers && debugType ==
-  'pwa-node'\"},{\"when\":\"jsDebugNetworkAvailable\"}]},{\"id\":\"workbench.vi\
-  ew.extensions\",\"themeIcon\":{\"id\":\"extensions-view-icon\"},\"name\":\"Ex\
-  tensions\",\"isBuiltin\":true,\"views\":[{\"when\":\"defaultExtensionViews &&
-  extensionsGalleryStatus == 'accessDenied' || defaultExtensionViews &&
-  extensionsGalleryStatus == 'requiresSignIn' || searchMarketplaceExtensions &&
-  extensionsGalleryStatus == 'accessDenied' || searchMarketplaceExtensions &&
-  extensionsGalleryStatus ==
-  'requiresSignIn'\"},{\"when\":\"defaultExtensionViews\"},{\"when\":\"searchEx\
-  tensionUpdates ||
+  'pwa-node'\"},{\"when\":\"jsDebugNetworkAvailable\"},{\"when\":\"debugType ==
+  'node-terminal' || debugType =~ /^pwa-/\"},{\"when\":\"debugType ==
+  'lldb'\"},{\"when\":\"debugType ==
+  'lldb'\"}]},{\"id\":\"workbench.view.extensions\",\"themeIcon\":{\"id\":\"ext\
+  ensions-view-icon\"},\"name\":\"Extensions\",\"isBuiltin\":true,\"views\":[{\
+  \"when\":\"defaultExtensionViews && extensionsGalleryStatus == 'accessDenied'
+  || defaultExtensionViews && extensionsGalleryStatus == 'requiresSignIn' ||
+  searchMarketplaceExtensions && extensionsGalleryStatus == 'accessDenied' ||
+  searchMarketplaceExtensions && extensionsGalleryStatus ==
+  'requiresSignIn'\"},{\"when\":\"defaultExtensionViews\"},{\"when\":\"defaultE\
+  xtensionViews\"},{\"when\":\"searchExtensionUpdates ||
   searchOutdatedExtensions\"},{\"when\":\"recommendedExtensions &&
   workbenchState != 'empty'\"},{\"when\":\"defaultExtensionViews && hasGallery
   && !hasInstalledExtensions\"},{\"when\":\"searchExtensionUpdates ||
@@ -213,19 +433,10 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   en\":\"defaultExtensionViews && hasGallery &&
   !config.extensions.showRecommendationsOnlyOnDemand &&
   !sortByUpdateDate\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledExtensions\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledMcpServers\"},{\"when\":\"config.chat.mcp.gallery.enabled &&
-  defaultExtensionViews && !chatSetupHidden && !hasInstalledMcpServers &&
-  mcpServersGalleryStatus == 'available' || config.chat.mcp.gallery.serviceUrl
-  && defaultExtensionViews && !chatSetupHidden && !hasInstalledMcpServers &&
-  mcpServersGalleryStatus == 'available' || defaultExtensionViews &&
-  !chatSetupHidden && !hasInstalledMcpServers && mcpServersGalleryStatus ==
-  'available' && productQualityType !=
-  'stable'\"},{\"when\":\"defaultExtensionViews && !chatSetupHidden &&
-  !config.chat.mcp.gallery.enabled && !config.chat.mcp.gallery.serviceUrl &&
-  !hasInstalledMcpServers && mcpServersGalleryStatus == 'available' &&
-  productQualityType == 'stable'\"},{\"when\":\"defaultExtensionViews &&
-  hasInstalledExtensions\"},{\"when\":\"hasGallery &&
+  hasInstalledMcpServers && !chatSetupDisabledInWorkspace && !chatSetupHidden &&
+  !config.chat.disableAIFeatures\"},{\"when\":\"defaultExtensionViews &&
+  hasInstalledAgentPlugins && !chatSetupDisabledInWorkspace &&
+  !chatSetupHidden\"},{\"when\":\"hasGallery &&
   searchMarketplaceExtensions\"},{\"when\":\"installedExtensions ||
   searchInstalledExtensions\"},{\"when\":\"searchEnabledExtensions\"},{\"when\":\
   \"searchDisabledExtensions\"},{\"when\":\"searchBuiltInExtensions\"},{\"when\
@@ -234,38 +445,42 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   \"searchUnsupportedWorkspaceExtensions\"},{\"when\":\"searchUnsupportedWorksp\
   aceExtensions\"},{\"when\":\"searchUnsupportedWorkspaceExtensions &&
   virtualWorkspace\"},{\"when\":\"searchUnsupportedWorkspaceExtensions &&
-  virtualWorkspace\"},{\"when\":\"searchDeprecatedExtensions\"},{\"when\":\"con\
-  fig.chat.mcp.gallery.enabled && searchMcpServers && mcpServersGalleryStatus ==
-  'available' || config.chat.mcp.gallery.serviceUrl && searchMcpServers &&
-  mcpServersGalleryStatus == 'available' || searchMcpServers &&
-  mcpServersGalleryStatus == 'available' && productQualityType !=
-  'stable'\"},{\"when\":\"searchMcpServers && !config.chat.mcp.gallery.enabled
-  && !config.chat.mcp.gallery.serviceUrl && mcpServersGalleryStatus ==
-  'available' && productQualityType ==
-  'stable'\"}]},{\"id\":\"workbench.view.remote\",\"themeIcon\":{\"id\":\"remot\
-  e-explorer-view-icon\"},\"name\":\"Remote
-  Explorer\",\"isBuiltin\":true,\"views\":[{},{\"when\":\"false\"}]},{\"id\":\"\
-  workbench.view.extension.python\",\"name\":\"Python\",\"isBuiltin\":false},{\
-  \"id\":\"workbench.view.extension.containersView\",\"iconUrl\":{\"$mid\":1,\"\
-  path\":\"%%EXTENSION_DATA_PATH%%/ms-azuretools.vscode-containers-2.2.0-univer\
-  sal/resources/ContainerTools.svg\",\"scheme\":\"file\"},\"name\":\"Containers\
-  \",\"isBuiltin\":false,\"views\":[{},{},{},{},{},{},{}]},{\"id\":\"workbench.\
-  view.extension.kubernetesView\",\"name\":\"Kubernetes\",\"isBuiltin\":false},{\
-  \"id\":\"workbench.view.extension.github-pull-requests\",\"name\":\"GitHub\",\
-  \"isBuiltin\":false},{\"id\":\"workbench.view.extension.cmake-view\",\"name\":\
-  \"CMake\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.hexExplorer\
-  \",\"name\":\"Hex
-  Editor\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.makefile__vi\
-  ewContainer\",\"name\":\"Makefile\",\"isBuiltin\":false},{\"id\":\"workbench.\
-  view.extension.githd-explorer\",\"name\":\"GitHD\",\"isBuiltin\":false},{\"id\
-  \":\"workbench.view.extension.references-view\",\"themeIcon\":{\"id\":\"refer\
-  ences\"},\"name\":\"References\",\"isBuiltin\":false,\"views\":[{\"when\":\"r\
-  eference-list.isActive\"}]},{\"id\":\"workbench.view.extension.rustSyntaxTree\
-  Container\",\"name\":\"Rust Syntax
-  Tree\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.sqltoolsActivi\
-  tyBarContainer\",\"name\":\"SQLTools\",\"isBuiltin\":false},{\"id\":\"workben\
-  ch.view.extension.todo-tree-container\",\"name\":\"TODOs\",\"isBuiltin\":fals\
-  e},{\"id\":\"workbench.view.extension.github-actions\",\"name\":\"GitHub
+  virtualWorkspace\"},{\"when\":\"searchDeprecatedExtensions\"},{\"when\":\"sea\
+  rchRestartRequiredExtensions\"},{\"when\":\"searchAgentPlugins &&
+  !chatSetupDisabledInWorkspace &&
+  !chatSetupHidden\"},{\"when\":\"searchMcpServers &&
+  !chatSetupDisabledInWorkspace && !chatSetupHidden &&
+  !config.chat.disableAIFeatures\"}]},{\"id\":\"workbench.view.remote\",\"theme\
+  Icon\":{\"id\":\"remote-explorer-view-icon\"},\"name\":\"Remote
+  Explorer\",\"isBuiltin\":true,\"views\":[{},{\"when\":\"true\"}]},{\"id\":\"w\
+  orkbench.view.extension.containersView\",\"name\":\"Containers\",\"isBuiltin\
+  \":false,\"views\":[{},{},{},{},{},{},{}]},{\"id\":\"workbench.view.extension\
+  .kubernetesView\",\"name\":\"Kubernetes\",\"isBuiltin\":false,\"views\":[{},{\
+  },{}]},{\"id\":\"workbench.view.extension.github-pull-requests\",\"name\":\"G\
+  itHub\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.cmake-view\",\
+  \"themeIcon\":{\"id\":\"cmake-tools-cmake-view-2\"},\"name\":\"CMake\",\"isBu\
+  iltin\":false,\"views\":[{\"when\":\"cmake:enableFullFeatureSet\"},{\"when\":\
+  \"cmake:isInitializing &&
+  !cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\"},{\"w\
+  hen\":\"cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\
+  \"}]},{\"id\":\"workbench.view.extension.hexExplorer\",\"name\":\"Hex
+  Editor\",\"isBuiltin\":false,\"views\":[{\"when\":\"hexEditor:showSidebarInsp\
+  ector\"}]},{\"id\":\"workbench.view.extension.makefile__viewContainer\",\"name\
+  \":\"Makefile\",\"isBuiltin\":false,\"views\":[{\"when\":\"isWorkspaceTrusted
+  ||
+  makefile:testing\"}]},{\"id\":\"workbench.view.extension.githd-explorer\",\"n\
+  ame\":\"GitHD\",\"isBuiltin\":false,\"views\":[{\"when\":\"githd.hasGitRepo\"\
+  }]},{\"id\":\"workbench.view.extension.references-view\",\"themeIcon\":{\"id\
+  \":\"references\"},\"name\":\"References\",\"isBuiltin\":false,\"views\":[{\"\
+  when\":\"reference-list.isActive\"}]},{\"id\":\"workbench.view.extension.rust\
+  SyntaxTreeContainer\",\"themeIcon\":{\"id\":\"list-tree\"},\"name\":\"Rust
+  Syntax
+  Tree\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.rust-analyzer.showSy\
+  ntaxTree &&
+  inRustProject\"}]},{\"id\":\"workbench.view.extension.sqltoolsActivityBarCont\
+  ainer\",\"name\":\"SQLTools\",\"isBuiltin\":false},{\"id\":\"workbench.view.e\
+  xtension.todo-tree-container\",\"name\":\"TODOs\",\"isBuiltin\":false},{\"id\
+  \":\"workbench.view.extension.github-actions\",\"name\":\"GitHub
   Actions\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.cl_eide_view\
   \",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.github-pull-request\
   \",\"name\":\"GitHub Pull
@@ -274,16 +489,13 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   \"isBuiltin\":false},{\"id\":\"workbench.view.extension.dockerView\",\"name\":\
   \"Docker\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.data-wrang\
   ler-primary\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.latex-w\
-  orkshop-activitybar\",\"name\":\"LaTeX\",\"isBuiltin\":false},{\"id\":\"workb\
-  ench.view.extension.cspell-info-explorer\",\"iconUrl\":{\"$mid\":1,\"path\":\
-  \"%%EXTENSION_DATA_PATH%%/streetsidesoftware.code-spell-checker-4.2.6-univers\
-  al/resources/dark/check_circle.svg\",\"scheme\":\"file\"},\"name\":\"Spell
-  Checker
+  orkshop-activitybar\",\"name\":\"LaTeX\",\"isBuiltin\":false,\"views\":[{\"wh\
+  en\":\"latex-workshop:enabled\"},{\"when\":\"latex-workshop:enabled\"},{\"when\
+  \":\"latex-workshop:enabled\"}]},{\"id\":\"workbench.view.extension.cspell-in\
+  fo-explorer\",\"name\":\"Spell Checker
   Info\",\"isBuiltin\":false,\"views\":[{\"when\":\"cSpell.context.displayCSpel\
-  lInfo\"}]},{\"id\":\"workbench.view.extension.cspell-regexp-explorer\",\"icon\
-  Url\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/streetsidesoftware.code-\
-  spell-checker-4.2.6-universal/resources/dark/check_circle.svg\",\"scheme\":\"\
-  file\"},\"name\":\"Regular
+  lInfo\"}]},{\"id\":\"workbench.view.extension.cspell-regexp-explorer\",\"name\
+  \":\"Regular
   Expressions\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.cSpell.experi\
   mental.enableRegexpView\"}]},{\"id\":\"workbench.view.extension.taskActivity\
   \",\"name\":\"Task
@@ -315,56 +527,70 @@ workbench.activityBar.hidden: "false"
 workbench.activityBar.location: bottom
 workbench.auxiliaryBar.empty: "false"
 workbench.auxiliaryBar.lastNonMaximizedSize: "300"
-workbench.auxiliarybar.pinnedPanels: '[{"id":"workbench.panel.chatEditing","pinned":true,"visible":false,"order":101},{"id":"workbench.panel.chat","pinned":true,"visible":false,"order":1}]'
-workbench.auxiliarybar.placeholderPanels: '[{"id":"workbench.panel.chatEditing","name":"Copilot
-  Edits","isBuiltin":false},{"id":"workbench.panel.chat","themeIcon":{"id":"chat-sparkle"},"name":"Chat","isBuiltin":true,"views":[{"when":"chatExtensionInvalid
-  || chatPanelParticipantRegistered || !chatSetupDisabled &&
-  !chatSetupHidden"}]}]'
-workbench.auxiliaryBar.size: "294"
+workbench.auxiliarybar.pinnedPanels: '[{"id":"workbench.viewContainer.agentSessions","pinned":true,"visible":false,"order":6},{"id":"workbench.panel.chatEditing","pinned":true,"visible":false,"order":101},{"id":"workbench.panel.chat","pinned":true,"visible":false,"order":1},{"id":"workbench.views.service.auxiliarybar.2cfe957e-b303-4d2d-b1f8-93eefe14d34e","pinned":true,"visible":false}]'
+workbench.auxiliarybar.placeholderPanels: "[{\"id\":\"workbench.viewContainer.a\
+  gentSessions\",\"name\":\"Agents\",\"isBuiltin\":false},{\"id\":\"workbench.p\
+  anel.chatEditing\",\"name\":\"Copilot
+  Edits\",\"isBuiltin\":false},{\"id\":\"workbench.panel.chat\",\"themeIcon\":{\
+  \"id\":\"chat-view-icon\"},\"name\":\"Chat\",\"isBuiltin\":true,\"views\":[{\
+  \"when\":\"chatExtensionInvalid && !chatAccountPolicyGateActive ||
+  chatPanelParticipantRegistered && !chatAccountPolicyGateActive ||
+  !chatAccountPolicyGateActive && !chatSetupDisabledInWorkspace &&
+  !chatSetupHidden &&
+  !config.chat.disableAIFeatures\"},{\"when\":\"managedSettingsUpdateRequired\"\
+  }]},{\"id\":\"workbench.views.service.auxiliarybar.2cfe957e-b303-4d2d-b1f8-93\
+  eefe14d34e\",\"themeIcon\":{\"id\":\"source-control-view-icon\"},\"name\":\"S\
+  ource
+  Control\",\"isBuiltin\":true,\"views\":[{\"when\":\"scm.historyProviderCount
+  && scm.historyProviderCount != '0'\"}]}]"
+workbench.auxiliaryBar.size: "300"
 workbench.chat.hideMovedChatWelcomeView: "true"
 workbench.chat.hideWelcomeView: "true"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["json",true],["python",true],["jsonc",true],["diff",true],["ignore",true],["shellscript",true],["properties",true],["dockerfile",true],["markdown",true],["dockercompose",true],["plaintext",true],["yaml",true]]'
+workbench.editor.languageDetectionOpenedLanguages.global: '[["diff",true],["bibtex",true],["plaintext",true],["csv",true],["toml",true],["ignore",true],["shellscript",true],["python",true],["markdown",true],["properties",true],["latex",true],["yaml",true]]'
 workbench.explorer.downloadPath: c:\Users\rjj\Downloads
-workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":false},{"id":"timeline","isHidden":false},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"cmake.projectStatus","isHidden":false},{"id":"cmake.outline","isHidden":false},{"id":"cmake.pinnedCommands","isHidden":false},{"id":"effectiveMetadata","isHidden":false},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"taskExplorer","isHidden":false},{"id":"codetour.tours","isHidden":false},{"id":"github-actions.current-branch","isHidden":false},{"id":"github-actions.workflows","isHidden":false},{"id":"github-actions.settings","isHidden":false},{"id":"github-actions.empty-view","isHidden":false},{"id":"extension.vsKubernetesExplorer","isHidden":false},{"id":"extension.vsKubernetesHelmRepoExplorer","isHidden":false},{"id":"kubernetes.cloudExplorer","isHidden":false},{"id":"pw.extension.locatorsView","isHidden":false},{"id":"rustDependencies","isHidden":false}]'
+workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":true},{"id":"timeline","isHidden":true},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"cmake.projectStatus","isHidden":false},{"id":"cmake.outline","isHidden":false},{"id":"cmake.pinnedCommands","isHidden":false},{"id":"effectiveMetadata","isHidden":false},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"taskExplorer","isHidden":false},{"id":"codetour.tours","isHidden":false},{"id":"github-actions.current-branch","isHidden":false},{"id":"github-actions.workflows","isHidden":false},{"id":"github-actions.settings","isHidden":false},{"id":"github-actions.empty-view","isHidden":false},{"id":"extension.vsKubernetesExplorer","isHidden":false},{"id":"extension.vsKubernetesHelmRepoExplorer","isHidden":false},{"id":"kubernetes.cloudExplorer","isHidden":false},{"id":"pw.extension.locatorsView","isHidden":false},{"id":"rustDependencies","isHidden":true},{"id":"go.explorer","isHidden":false},{"id":"go.package.outline","isHidden":false}]'
 workbench.grid.size: '{"height":672,"width":1024}'
+workbench.newDefaultThemeNotification: "true"
 workbench.panel.alignment: center
 workbench.panel.chat.hidden: '[{"id":"workbench.panel.chat.view.copilot","isHidden":false}]'
 workbench.panel.chatEditing.hidden: '[{"id":"workbench.panel.chat.view.edits","isHidden":false}]'
 workbench.panel.chatSidebar.hidden: '[{"id":"workbench.panel.chat.view.copilot","isHidden":false}]'
-workbench.panel.lastNonMaximizedHeight: "255"
+workbench.panel.lastNonMaximizedHeight: "277"
 workbench.panel.lastNonMaximizedWidth: "300"
 workbench.panel.markers.hidden: '[{"id":"workbench.panel.markers.view","isHidden":false}]'
 workbench.panel.output.hidden: '[{"id":"workbench.panel.output","isHidden":false}]'
-workbench.panel.pinnedPanels: '[{"id":"terminal","pinned":true,"visible":false,"order":3},{"id":"workbench.panel.markers","pinned":true,"visible":false,"order":0},{"id":"workbench.panel.comments","pinned":true,"visible":false,"order":10},{"id":"workbench.panel.output","pinned":true,"visible":false,"order":1},{"id":"workbench.panel.repl","pinned":true,"visible":false,"order":2},{"id":"workbench.panel.testResults","pinned":true,"visible":false,"order":3},{"id":"~remote.forwardedPortsContainer","pinned":true,"visible":false,"order":5},{"id":"workbench.view.extension.jupyter-variables","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.githd-panel","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.cspellPanel","pinned":true,"visible":false,"order":6},{"id":"refactorPreview","pinned":true,"visible":false},{"id":"workbench.view.extension.playwrightContainer","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.sqltoolsPanelContainer","pinned":true,"visible":false,"order":9}]'
+workbench.panel.pinnedPanels: '[{"id":"terminal","pinned":true,"visible":false,"order":3},{"id":"workbench.panel.markers","pinned":true,"visible":false,"order":0},{"id":"workbench.panel.comments","pinned":true,"visible":false,"order":10},{"id":"workbench.panel.output","pinned":true,"visible":false,"order":1},{"id":"workbench.panel.repl","pinned":true,"visible":false,"order":2},{"id":"workbench.panel.testResults","pinned":true,"visible":false,"order":3},{"id":"~remote.forwardedPortsContainer","pinned":true,"visible":false,"order":5},{"id":"workbench.view.extension.jupyter-variables","pinned":true,"visible":false,"order":7},{"id":"workbench.view.extension.githd-panel","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.cspellPanel","pinned":true,"visible":false,"order":7},{"id":"refactorPreview","pinned":true,"visible":false},{"id":"workbench.view.extension.playwrightContainer","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.sqltoolsPanelContainer","pinned":true,"visible":false,"order":9}]'
 workbench.panel.placeholderPanels: '[{"id":"terminal","themeIcon":{"id":"terminal-view-icon"},"name":"Terminal","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.markers","themeIcon":{"id":"markers-view-icon"},"name":"Problems","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.comments","name":"Comments","isBuiltin":false},{"id":"workbench.panel.output","themeIcon":{"id":"output-view-icon"},"name":"Output","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.repl","themeIcon":{"id":"debug-console-view-icon"},"name":"Debug
   Console","isBuiltin":true,"views":[{"when":"debuggersAvailable"}]},{"id":"workbench.panel.testResults","themeIcon":{"id":"test-results-icon"},"name":"Test
-  Results","isBuiltin":true,"views":[{"when":"testing.hasAnyResults"}]},{"id":"~remote.forwardedPortsContainer","themeIcon":{"id":"ports-view-icon"},"name":"Ports","isBuiltin":true,"views":[{}]},{"id":"workbench.view.extension.jupyter-variables","name":"Jupyter","isBuiltin":false},{"id":"workbench.view.extension.githd-panel","name":"GitHD","isBuiltin":false},{"id":"workbench.view.extension.cspellPanel","iconUrl":{"$mid":1,"path":"%%EXTENSION_DATA_PATH%%/streetsidesoftware.code-spell-checker-4.2.6-universal/resources/dark/check_circle.svg","scheme":"file"},"name":"Spell
+  Results","isBuiltin":true,"views":[{"when":"testing.hasAnyResults"}]},{"id":"~remote.forwardedPortsContainer","themeIcon":{"id":"ports-view-icon"},"name":"Ports","isBuiltin":true,"views":[{}]},{"id":"workbench.view.extension.jupyter-variables","name":"Jupyter","isBuiltin":false},{"id":"workbench.view.extension.githd-panel","name":"GitHD","isBuiltin":false,"views":[{"when":"githd.hasGitRepo
+  &&
+  !githd.expressMode"}]},{"id":"workbench.view.extension.cspellPanel","name":"Spell
   Checker","isBuiltin":false,"views":[{},{}]},{"id":"refactorPreview","themeIcon":{"id":"refactor-preview-view-icon"},"name":"Refactor
   Preview","isBuiltin":true,"views":[{"when":"refactorPreview.enabled"}]},{"id":"workbench.view.extension.playwrightContainer","name":"Playwright","isBuiltin":false},{"id":"workbench.view.extension.sqltoolsPanelContainer","name":"SQL
   Console","isBuiltin":false}]'
 workbench.panel.repl.hidden: '[{"id":"workbench.panel.repl.view","isHidden":false}]'
-workbench.panel.size: "255"
-workbench.processExplorerWindowState: '{"bounds":{"x":208,"y":69,"width":802,"height":502}}'
+workbench.panel.size: "277"
+workbench.processExplorerWindowState: '{"bounds":{"x":0,"y":0,"width":1135,"height":600}}'
 workbench.quickInput.viewState: '{"top":0.009345794392523364,"left":0.5257920273789415}'
 workbench.scm.views.state.hidden: '[{"id":"workbench.scm","isHidden":false},{"id":"gitlens.views.repositories:scm","isHidden":false},{"id":"gitlens.views.fileHistory:scm","isHidden":false},{"id":"gitlens.views.lineHistory:scm","isHidden":false},{"id":"gitlens.views.compare:scm","isHidden":false},{"id":"gitlens.views.search:scm","isHidden":false},{"id":"pr:scm","isHidden":false},{"id":"prStatus:scm","isHidden":false},{"id":"workbench.scm.repositories","isHidden":true},{"id":"gitlens.views.repositories","isHidden":true},{"id":"gitlens.views.commits","isHidden":false},{"id":"gitlens.views.fileHistory","isHidden":false},{"id":"gitlens.views.lineHistory","isHidden":true},{"id":"gitlens.views.branches","isHidden":true},{"id":"gitlens.views.remotes","isHidden":true},{"id":"gitlens.views.stashes","isHidden":true},{"id":"gitlens.views.tags","isHidden":true},{"id":"gitlens.views.contributors","isHidden":true},{"id":"gitlens.views.searchAndCompare","isHidden":true},{"id":"gitlens.views.worktrees","isHidden":true},{"id":"gitlens.views.commitDetails","isHidden":true},{"id":"workbench.scm.sync","isHidden":false},{"id":"workbench.scm.history","isHidden":false},{"id":"gitlens.views.scm.grouped","isHidden":false}]'
 workbench.sideBar.position: "0"
-workbench.sideBar.size: "311"
+workbench.sideBar.size: "309"
 workbench.statusBar.hidden: "false"
 workbench.statusbar.hidden: '["status.feedback","ms-vsliveshare.vsliveshare","vscode.json-language-features.status.json.resolveError","ms-python.vscode-pylance/python.analysis.typeCheckingMode","streetsidesoftware.code-spell-checker.spell
   checker status
-  id","ms-kubernetes-tools.vscode-kubernetes-tools","eamodio.gitlens.gitlens.graph","humao.rest-client.environment","hediet.vscode-drawio","ms-vsliveshare.vsliveshare.liveshare.userStatusBarItem","fill-labs.dependi","cweijan.vscode-office.environment","GitHub.copilot.status","chat.statusBarEntry","vscode.debug-auto-launch.status.debug.autoAttach","ms-dotnettools.csdevkit.csdevkit.status","mtxr.sqltools","aiStatsStatusBar"]'
+  id","ms-kubernetes-tools.vscode-kubernetes-tools","eamodio.gitlens.gitlens.graph","humao.rest-client.environment","hediet.vscode-drawio","ms-vsliveshare.vsliveshare.liveshare.userStatusBarItem","fill-labs.dependi","cweijan.vscode-office.environment","GitHub.copilot.status","chat.statusBarEntry","vscode.debug-auto-launch.status.debug.autoAttach","ms-dotnettools.csdevkit.csdevkit.status","mtxr.sqltools","aiStatsStatusBar","lang2hong.githd"]'
 workbench.telemetryOptOutShown: "true"
-workbench.view.debug.state.hidden: '[{"id":"workbench.debug.welcome","isHidden":false},{"id":"workbench.debug.variablesView","isHidden":false},{"id":"workbench.debug.watchExpressionsView","isHidden":true},{"id":"workbench.debug.callStackView","isHidden":false},{"id":"workbench.debug.loadedScriptsView","isHidden":true},{"id":"workbench.debug.breakPointsView","isHidden":false},{"id":"jsBrowserBreakpoints","isHidden":true},{"id":"jsExcludedCallers","isHidden":false},{"id":"CppSshTargetsView","isHidden":false},{"id":"loadedModules","isHidden":false},{"id":"lldb.loadedModules","isHidden":false},{"id":"lldb.excludedCallers","isHidden":false},{"id":"jsDebugNetworkTree","isHidden":false},{"id":"workbench.scm.repositories","isHidden":false,"order":0},{"id":"workbench.explorer.openEditorsView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"outline","isHidden":false},{"id":"effectiveMetadata","isHidden":false},{"id":"commitViewProvider","isHidden":true},{"id":"compareCommitViewProvider","isHidden":false},{"id":"xmlTreeView","isHidden":false},{"id":"go.explorer","isHidden":false},{"id":"go.package.outline","isHidden":false},{"id":"liveshare.session.explorer","isHidden":false},{"id":"rustDependencies","isHidden":false},{"id":"codetour.tours","isHidden":false},{"id":"lldb-dap.modules","isHidden":false},{"id":"vscode-js-profile-flame.realtime","isHidden":false}]'
+workbench.view.debug.state.hidden: '[{"id":"workbench.debug.welcome","isHidden":false},{"id":"workbench.debug.variablesView","isHidden":false},{"id":"workbench.debug.watchExpressionsView","isHidden":true},{"id":"workbench.debug.callStackView","isHidden":false},{"id":"workbench.debug.loadedScriptsView","isHidden":true},{"id":"workbench.debug.breakPointsView","isHidden":false},{"id":"jsBrowserBreakpoints","isHidden":true},{"id":"jsExcludedCallers","isHidden":false},{"id":"CppSshTargetsView","isHidden":false},{"id":"loadedModules","isHidden":false},{"id":"lldb.loadedModules","isHidden":false},{"id":"lldb.excludedCallers","isHidden":false},{"id":"jsDebugNetworkTree","isHidden":false},{"id":"workbench.scm.repositories","isHidden":false,"order":0},{"id":"workbench.explorer.openEditorsView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"outline","isHidden":false},{"id":"effectiveMetadata","isHidden":false},{"id":"commitViewProvider","isHidden":true},{"id":"compareCommitViewProvider","isHidden":false},{"id":"xmlTreeView","isHidden":false},{"id":"go.explorer","isHidden":false},{"id":"go.package.outline","isHidden":false},{"id":"liveshare.session.explorer","isHidden":false},{"id":"rustDependencies","isHidden":false},{"id":"codetour.tours","isHidden":false},{"id":"lldb-dap.modules","isHidden":false},{"id":"vscode-js-profile-flame.realtime","isHidden":false},{"id":"workbench.notebook.variables","isHidden":false}]'
 workbench.view.extension.42crunch-platform.state.hidden: '[{"id":"platformExplorer","isHidden":false},{"id":"platformWelcome","isHidden":false}]'
 workbench.view.extension.bookmarks.state.hidden: '[{"id":"bookmarksExplorer","isHidden":false},{"id":"bookmarksHelpAndFeedback","isHidden":false}]'
 workbench.view.extension.chatgpt-china-view-container.state.hidden: '[{"id":"chatgpt-china.view","isHidden":false}]'
 workbench.view.extension.chatgpt-vscode-plugin.state.hidden: '[{"id":"chatgpt-vscode-plugin.view","isHidden":false}]'
 workbench.view.extension.chatgpt-vscode-view-container.state.hidden: '[{"id":"chatgpt-vscode.view","isHidden":false}]'
 workbench.view.extension.cl_eide_view.state.hidden: '[{"id":"cl.eide.view.projects","isHidden":false},{"id":"cl.eide.view.operations","isHidden":false}]'
-workbench.view.extension.cmake-view.state.hidden: '[{"id":"cmake.projectStatus","isHidden":true,"order":1},{"id":"cmake.outline","isHidden":false,"order":0},{"id":"cmake.pinnedCommands","isHidden":true,"order":2}]'
+workbench.view.extension.cmake-view.state.hidden: '[{"id":"cmake.projectStatus","isHidden":true,"order":1},{"id":"cmake.outline","isHidden":false,"order":0},{"id":"cmake.pinnedCommands","isHidden":true,"order":2},{"id":"cmake.initializing","isHidden":false},{"id":"cmake.bookmarks","isHidden":false}]'
 workbench.view.extension.cmake__viewContainer.state.hidden: '[{"id":"cmake.outline","isHidden":false}]'
 workbench.view.extension.codeium.state.hidden: '[{"id":"codeium.chatPanelView","isHidden":false}]'
-workbench.view.extension.containersView.state.hidden: '[{"id":"vscode-containers.views.containers","isHidden":false},{"id":"vscode-containers.views.images","isHidden":false},{"id":"vscode-containers.views.registries","isHidden":true},{"id":"vscode-containers.views.networks","isHidden":false},{"id":"vscode-containers.views.volumes","isHidden":false},{"id":"vscode-containers.views.dockerContexts","isHidden":true},{"id":"vscode-containers.views.help","isHidden":true}]'
+workbench.view.extension.containersView.state.hidden: '[{"id":"vscode-containers.views.containers","isHidden":false,"order":0},{"id":"vscode-containers.views.images","isHidden":false,"order":2},{"id":"vscode-containers.views.registries","isHidden":true,"order":3},{"id":"vscode-containers.views.networks","isHidden":false,"order":1},{"id":"vscode-containers.views.volumes","isHidden":false,"order":4},{"id":"vscode-containers.views.dockerContexts","isHidden":true,"order":5},{"id":"vscode-containers.views.help","isHidden":true,"order":6}]'
 workbench.view.extension.cspell-info-explorer.state.hidden: '[{"id":"cSpellInfoView","isHidden":false},{"id":"cSpellRegExpView","isHidden":false}]'
 workbench.view.extension.cspellPanel.state.hidden: '[{"id":"cSpellIssuesViewByFile","isHidden":false},{"id":"cSpellIssuesViewByIssue","isHidden":false}]'
 workbench.view.extension.data-wrangler-primary.state.hidden:
@@ -386,7 +612,7 @@ workbench.view.extension.jupyter-variables.state.hidden: '[{"id":"jupyterViewVar
 workbench.view.extension.jupyter.state.hidden: '[{"id":"cell-tag","isHidden":false}]'
 workbench.view.extension.kubernetesView.state.hidden: '[{"id":"extension.vsKubernetesExplorer","isHidden":false},{"id":"extension.vsKubernetesHelmRepoExplorer","isHidden":false},{"id":"kubernetes.cloudExplorer","isHidden":false}]'
 workbench.view.extension.latex-workshop-activitybar.state.hidden:
-  '[{"id":"latex-workshop-commands","isHidden":false},{"id":"latex-workshop-structure","isHidden":false},{"id":"latex-workshop-snippet-view","isHidden":false}]'
+  '[{"id":"latex-workshop-commands","isHidden":false},{"id":"latex-workshop-structure","isHidden":false},{"id":"latex-workshop-snippet-view","isHidden":false},{"id":"latex-workshop-math-symbols","isHidden":false}]'
 workbench.view.extension.leetcode.state.hidden: '[{"id":"leetCodeExplorer","isHidden":false}]'
 workbench.view.extension.liveshare.state.hidden: '[{"id":"liveshare.session","isHidden":false},{"id":"liveshare.help","isHidden":false},{"id":"liveshare.devtools","isHidden":false}]'
 workbench.view.extension.makefile__viewContainer.state.hidden: '[{"id":"makefile.outline","isHidden":false}]'
@@ -413,14 +639,15 @@ workbench.view.extension.vscode-chatgpt-view-container.state.hidden: '[{"id":"vs
 workbench.view.extension.vscode-serial-monitor-tools.state.hidden:
   '[{"id":"vscode-serial-monitor.monitor0","isHidden":false},{"id":"vscode-serial-monitor.monitor1","isHidden":false},{"id":"vscode-serial-monitor.monitor2","isHidden":false}]'
 workbench.view.extension.workspaceViewer.state.hidden: '[{"id":"workspaceViewer","isHidden":false},{"id":"rHelpPages","isHidden":false},{"id":"rLiveShare","isHidden":false}]'
-workbench.view.extensions.state.hidden: '[{"id":"workbench.views.extensions.local.installed","isHidden":false},{"id":"workbench.views.extensions.remote.installed","isHidden":false},{"id":"workbench.views.extensions.searchOutdated","isHidden":false},{"id":"workbench.views.extensions.workspaceRecommendations","isHidden":false},{"id":"workbench.views.extensions.popular","isHidden":false},{"id":"workbench.views.extensions.searchRecentlyUpdated","isHidden":false},{"id":"workbench.views.extensions.otherRecommendations","isHidden":false},{"id":"extensions.recommendedList","isHidden":true},{"id":"workbench.views.extensions.marketplace","isHidden":false},{"id":"workbench.views.extensions.searchInstalled","isHidden":false},{"id":"workbench.views.extensions.searchEnabled","isHidden":false},{"id":"workbench.views.extensions.searchDisabled","isHidden":false},{"id":"workbench.views.extensions.searchBuiltin","isHidden":false},{"id":"workbench.views.extensions.searchWorkspaceUnsupported","isHidden":false},{"id":"workbench.views.extensions.builtinFeatureExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinThemeExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinProgrammingLanguageExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.deprecatedExtensions","isHidden":false},{"id":"workbench.views.extensions.installed","isHidden":false},{"id":"workbench.views.extensions.enabled","isHidden":true},{"id":"workbench.views.extensions.disabled","isHidden":true},{"id":"workbench.views.extensions.web.installed","isHidden":false},{"id":"workbench.views.mcp.installed","isHidden":false},{"id":"workbench.views.mcp.marketplace","isHidden":false},{"id":"workbench.views.mcp.default.marketplace","isHidden":true},{"id":"workbench.views.extensions.marketplaceAccess","isHidden":false},{"id":"workbench.views.mcp.default.welcomeView","isHidden":false},{"id":"workbench.views.mcp.welcomeView","isHidden":false}]'
+workbench.view.extensions.state.hidden: '[{"id":"workbench.views.extensions.local.installed","isHidden":false},{"id":"workbench.views.extensions.remote.installed","isHidden":false},{"id":"workbench.views.extensions.searchOutdated","isHidden":false},{"id":"workbench.views.extensions.workspaceRecommendations","isHidden":false},{"id":"workbench.views.extensions.popular","isHidden":false},{"id":"workbench.views.extensions.searchRecentlyUpdated","isHidden":false},{"id":"workbench.views.extensions.otherRecommendations","isHidden":false},{"id":"extensions.recommendedList","isHidden":true},{"id":"workbench.views.extensions.marketplace","isHidden":false},{"id":"workbench.views.extensions.searchInstalled","isHidden":false},{"id":"workbench.views.extensions.searchEnabled","isHidden":false},{"id":"workbench.views.extensions.searchDisabled","isHidden":false},{"id":"workbench.views.extensions.searchBuiltin","isHidden":false},{"id":"workbench.views.extensions.searchWorkspaceUnsupported","isHidden":false},{"id":"workbench.views.extensions.builtinFeatureExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinThemeExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinProgrammingLanguageExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.deprecatedExtensions","isHidden":false},{"id":"workbench.views.extensions.installed","isHidden":false},{"id":"workbench.views.extensions.enabled","isHidden":true},{"id":"workbench.views.extensions.disabled","isHidden":true},{"id":"workbench.views.extensions.web.installed","isHidden":false},{"id":"workbench.views.mcp.installed","isHidden":false},{"id":"workbench.views.mcp.marketplace","isHidden":false},{"id":"workbench.views.mcp.default.marketplace","isHidden":true},{"id":"workbench.views.extensions.marketplaceAccess","isHidden":false},{"id":"workbench.views.mcp.default.welcomeView","isHidden":false},{"id":"workbench.views.mcp.welcomeView","isHidden":false},{"id":"workbench.views.agentPlugins.installed","isHidden":false},{"id":"workbench.views.agentPlugins.default.marketplace","isHidden":true},{"id":"workbench.views.extensions.restartRequired","isHidden":false},{"id":"workbench.views.agentPlugins.marketplace","isHidden":false}]'
 workbench.view.remote.state.hidden: '[{"id":"remoteTargets","isHidden":false},{"id":"remoteHub.views.workspaceRepositories","isHidden":false},{"id":"targetsContainers","isHidden":false},{"id":"targetsWsl","isHidden":false},{"id":"detailsContainers","isHidden":false},{"id":"devVolumes","isHidden":false},{"id":"~remote.helpPanel","isHidden":true},{"id":"github.codespaces.explorer","isHidden":false},{"id":"github.codespaces.warnExplorer","isHidden":false},{"id":"github.codespaces.performanceExplorer","isHidden":false},{"id":"sshHosts","isHidden":false},{"id":"wslTargets","isHidden":false}]'
 workbench.view.search.state.hidden: '[{"id":"workbench.view.search","isHidden":false,"order":0},{"id":"chatgpt-vscode.view","isHidden":false},{"id":"workbench.scm.repositories","isHidden":false,"order":1},{"id":"workbench.scm","isHidden":false,"order":3},{"id":"workbench.scm.history","isHidden":false}]'
 workbench.view.sync.state.hidden: '[{"id":"workbench.views.sync.conflicts","isHidden":false},{"id":"workbench.views.sync.remoteActivity","isHidden":false},{"id":"workbench.views.sync.machines","isHidden":false},{"id":"workbench.views.sync.localActivity","isHidden":false},{"id":"workbench.views.sync.troubleshoot","isHidden":false},{"id":"workbench.views.sync.externalActivity","isHidden":false}]'
-workbench.views.extensions.installed.size: "40"
-workbench.views.extensions.local.installed.size: "11"
-workbench.views.extensions.remote.installed.size: "43"
+workbench.views.extensions.installed.size: "47"
+workbench.views.extensions.local.installed.size: "46"
+workbench.views.extensions.remote.installed.size: "46"
 workbench.views.service.auxiliarybar.148df493-620f-4996-9cf5-4d7ff19a829a.state.hidden: '[{"id":"gitlens.views.commitDetails","isHidden":false}]'
+workbench.views.service.auxiliarybar.2cfe957e-b303-4d2d-b1f8-93eefe14d34e.state.hidden: '[{"id":"workbench.scm.history","isHidden":false}]'
 workbench.views.service.auxiliarybar.dec427e1-7b26-40c9-9f74-4701442f5703.state.hidden: '[{"id":"gitlens.views.commitDetails","isHidden":false}]'
 workbench.views.service.panel.268c80ea-48ba-473d-b8e8-386cdd15af59.state.hidden: '[{"id":"cSpellIssuesViewByFile","isHidden":false}]'
 workbench.views.service.panel.276f9722-62d0-4db9-ad7d-e970565af551.state.hidden: '[{"id":"sqltoolsViewConsoleMessages","isHidden":false}]'
@@ -438,3 +665,4 @@ workbench.views.service.sidebar.faf4aedb-9c8b-4747-b796-236399094b24.state.hidde
 workbench.welcomePage.hiddenCategories: '["Setup","Beginner","Intermediate","ms-python.python#pythonWelcome","ms-azuretools.vscode-docker#dockerStart","ms-vscode-remote.remote-wsl#wslWelcome","ms-toolsai.jupyter#jupyterWelcome","SetupWeb","eamodio.gitlens#gitlens.plus","eamodio.gitlens#gitlens.welcome","ms-vscode.remote-repositories#remoteRepositoriesWalkthrough","github.copilot","ms-vscode.cpptools#cppWelcome","ms-vscode-remote.remote-wsl#wslWalkthrough","valentjn.vscode-ltex#ltex.walkthrough","alefragnani.Bookmarks#bookmarksWelcome","rust-lang.rust-analyzer#landing","eamodio.gitlens#welcome","GitLab.gitlab-workflow#placeholder","ms-toolsai.datawrangler#dataWranglerWelcome","ms-azuretools.vscode-containers#containersStart","ms-dotnettools.csdevkit#csdevkit.gettingStarted"]'
 workbench.welcomePage.walkthroughMetadata: '[["ms-vscode.remote-repositories#remoteRepositoriesWalkthrough",{"firstSeen":1706029458374,"stepIDs":["editCommitRepo","createGitHubPullRequest","continueOn","openRepo","remoteIndicator"],"manaullyOpened":false}],["eamodio.gitlens#gitlens.welcome",{"firstSeen":1706029636693,"stepIDs":["gitlens.welcome.tutorial","gitlens.welcome.sidebars","gitlens.welcome.currentLineBlame","gitlens.welcome.fileAnnotations","gitlens.welcome.revisionHistory","gitlens.welcome.commitGraph","gitlens.welcome.workspaces","gitlens.welcome.hostingServiceIntegrations","gitlens.welcome.labs","gitlens.welcome.preview","gitlens.welcome.trial","gitlens.welcome.services","gitlens.welcome.additional"],"manaullyOpened":false}],["ms-python.python#pythonWelcome",{"firstSeen":1706029636693,"stepIDs":["python.createPythonFile","python.installPythonWin8","python.installPythonMac","python.installPythonLinux","python.selectInterpreter","python.createEnvironment","python.runAndDebug","python.learnMoreWithDS"],"manaullyOpened":false}],["ms-python.python#pythonWelcome2",{"firstSeen":1706029636693,"stepIDs":["python.createPythonFolder","python.createPythonFile","python.installPythonWin8","python.installPythonMac","python.installPythonLinux","python.createEnvironment2","python.runAndDebug","python.learnMoreWithDS2"],"manaullyOpened":false}],["ms-python.python#pythonDataScienceWelcome",{"firstSeen":1706029636693,"stepIDs":["python.installJupyterExt","python.createNewNotebook","python.openInteractiveWindow","python.dataScienceLearnMore"],"manaullyOpened":false}],["ms-vscode-remote.remote-wsl#wslWalkthrough",{"firstSeen":1706029636693,"stepIDs":["explore.commands","open.wslwindow","create.project","open.project","linux.environment","install.tools","run.debug","come.back"],"manaullyOpened":false}],["ms-toolsai.jupyter#jupyterWelcome",{"firstSeen":1706029636693,"stepIDs":["ipynb.newUntitledIpynb","jupyter.selectKernel","jupyter.exploreAndDebug","jupyter.dataScienceLearnMore"],"manaullyOpened":false}],["alefragnani.Bookmarks#bookmarksWelcome",{"firstSeen":1706162942534,"stepIDs":["toggle","navigateToBookmarks","defineLabelsForYourBookmarks","exclusiveSideBar","workingWithRemotes","customizingAppearance"],"manaullyOpened":false}],["ms-azuretools.vscode-docker#dockerStart",{"firstSeen":1706162942534,"stepIDs":["openFolder","openFolderMac","scaffold","buildImage","runContainer","dockerExplorer","pushImage","azDeploy","learn"],"manaullyOpened":false}],["ms-vscode.cpptools#cppWelcome",{"firstSeen":1706162942534,"stepIDs":["awaiting.activation.mac","awaiting.activation.linux","awaiting.activation.windows","awaiting.activation.windows10","awaiting.activation.windows11","no.compilers.found.mac","no.compilers.found.linux","no.compilers.found.windows","no.compilers.found.windows10","no.compilers.found.windows11","verify.compiler.mac","verify.compiler.linux","verify.compiler.windows","verify.compiler.windows10","verify.compiler.windows11","create.cpp.file","relaunch.developer.command.prompt.windows","run.project.mac","run.project.linux","run.project.windows","customize.debugging.linux","customize.debugging.windows","customize.debugging.mac"],"manaullyOpened":false}],["valentjn.vscode-ltex#ltex.walkthrough",{"firstSeen":1712798640744,"stepIDs":["ltex.walkthrough.checkMarkdownDocuments","ltex.walkthrough.checkLatexDocuments","ltex.walkthrough.applyQuickFixes","ltex.walkthrough.customizeSettings","ltex.walkthrough.readDocumentation","ltex.walkthrough.getInvolved"],"manaullyOpened":false}],["eamodio.gitlens#welcome",{"firstSeen":1720057152507,"stepIDs":["get-started","core-features","pro-features","pro-trial","pro-upgrade","pro-reactivate","pro-paid","visualize","launchpad","code-collab","integrations","more"],"manaullyOpened":false}],["ms-toolsai.datawrangler#dataWranglerWelcome",{"firstSeen":1737009873966,"stepIDs":["openDataWrangler","openDataWrangler-web-variant","cleanDataUsingOperations","applyYourChanges","exportYourCode","openTitanicCSV"],"manaullyOpened":false}],["rust-lang.rust-analyzer#landing",{"firstSeen":1737098005547,"stepIDs":["setup","docs","faq","changelog"],"manaullyOpened":false}],["GitHub.copilot-chat#copilotWelcome",{"firstSeen":1745401207716,"stepIDs":["copilot.setup.signIn","copilot.setup.signInNoAction","copilot.setup.signUp","copilot.setup.signUpNoAction","copilot.panelChat","copilot.edits","copilot.firstSuggest","copilot.inlineChatNotMac","copilot.inlineChatMac","copilot.sparkle"],"manaullyOpened":false}],["ms-dotnettools.csdevkit#csdevkit.gettingStarted",{"firstSeen":1747978681928,"stepIDs":["ms-dotnettools.csdevkit#csdevkit.gettingStarted#csdevkit.signInStep","ms-dotnettools.csdevkit#csdevkit.gettingStarted#csdevkit.setupEnvironmentStep","ms-dotnettools.csdevkit#csdevkit.gettingStarted#csdevkit.openWorkspaceStep","ms-dotnettools.csdevkit#csdevkit.gettingStarted#csdevkit.createNewProjectStep","ms-dotnettools.csdevkit#csdevkit.gettingStarted#csdevkit.launchDebugAndTestStep","ms-dotnettools.csdevkit#csdevkit.gettingStarted#csdevkit.learnMoreStep"],"manaullyOpened":true}],["ms-azuretools.vscode-containers#containersStart",{"firstSeen":1748464614143,"stepIDs":["ms-azuretools.vscode-containers#containersStart#chooseContainerRuntime","ms-azuretools.vscode-containers#containersStart#openFolder","ms-azuretools.vscode-containers#containersStart#openFolderMac","ms-azuretools.vscode-containers#containersStart#scaffold","ms-azuretools.vscode-containers#containersStart#buildImage","ms-azuretools.vscode-containers#containersStart#runContainer","ms-azuretools.vscode-containers#containersStart#containerExplorer","ms-azuretools.vscode-containers#containersStart#pushImage","ms-azuretools.vscode-containers#containersStart#azDeploy","ms-azuretools.vscode-containers#containersStart#learn"],"manaullyOpened":true}]]'
 zokugun.cron-tasks: '{"version":"0.2.1"}'
+zokugun.vsix-manager: '{"version":"0.13.0"}'
