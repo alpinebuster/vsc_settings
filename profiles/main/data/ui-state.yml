@@ -337,9 +337,8 @@ ms-python.python: "{\"VSCode.ABExp.FeatureData\":{\"features\":[\"chat.defaultL\
   \",\"executable\":{\"filename\":\"/home/zhangqiang/.cache/pypoetry/virtualenv\
   s/hypertor-37TaftVK-py3.12/bin/python\",\"sysPrefix\":\"/home/zhangqiang/.cac\
   he/pypoetry/virtualenvs/hypertor-37TaftVK-py3.12\",\"ctime\":1795605015942,\"\
-  mtime\":1795605015942},\"searchLocation\":{\"$mid\":1,\"fsPath\":\"/home/work\
-  /zzz/hypertor\",\"path\":\"/home/work/zzz/hypertor\",\"scheme\":\"vscode-remo\
-  te\"},\"display\":\"Python 3.12.13
+  mtime\":1795605015942},\"searchLocation\":\"vscode-remote:/home/work/zzz/hype\
+  rtor\",\"display\":\"Python 3.12.13
   ('hypertor-37TaftVK-py3.12')\",\"version\":{\"major\":3,\"minor\":12,\"micro\
   \":13,\"release\":{\"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.13
   (main, Apr 30 2026, 15:00:18) [GCC
@@ -546,7 +545,7 @@ workbench.auxiliarybar.placeholderPanels: "[{\"id\":\"workbench.viewContainer.a\
 workbench.auxiliaryBar.size: "300"
 workbench.chat.hideMovedChatWelcomeView: "true"
 workbench.chat.hideWelcomeView: "true"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["diff",true],["bibtex",true],["plaintext",true],["csv",true],["toml",true],["ignore",true],["shellscript",true],["python",true],["markdown",true],["properties",true],["latex",true],["yaml",true]]'
+workbench.editor.languageDetectionOpenedLanguages.global: '[["diff",true],["bibtex",true],["plaintext",true],["csv",true],["ignore",true],["properties",true],["yaml",true],["latex",true],["markdown",true],["toml",true],["python",true],["shellscript",true]]'
 workbench.explorer.downloadPath: c:\Users\rjj\Downloads
 workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":true},{"id":"timeline","isHidden":true},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"cmake.projectStatus","isHidden":false},{"id":"cmake.outline","isHidden":false},{"id":"cmake.pinnedCommands","isHidden":false},{"id":"effectiveMetadata","isHidden":false},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"taskExplorer","isHidden":false},{"id":"codetour.tours","isHidden":false},{"id":"github-actions.current-branch","isHidden":false},{"id":"github-actions.workflows","isHidden":false},{"id":"github-actions.settings","isHidden":false},{"id":"github-actions.empty-view","isHidden":false},{"id":"extension.vsKubernetesExplorer","isHidden":false},{"id":"extension.vsKubernetesHelmRepoExplorer","isHidden":false},{"id":"kubernetes.cloudExplorer","isHidden":false},{"id":"pw.extension.locatorsView","isHidden":false},{"id":"rustDependencies","isHidden":true},{"id":"go.explorer","isHidden":false},{"id":"go.package.outline","isHidden":false}]'
 workbench.grid.size: '{"height":672,"width":1024}'
@@ -574,7 +573,7 @@ workbench.processExplorerWindowState: '{"bounds":{"x":0,"y":0,"width":1135,"heig
 workbench.quickInput.viewState: '{"top":0.009345794392523364,"left":0.5257920273789415}'
 workbench.scm.views.state.hidden: '[{"id":"workbench.scm","isHidden":false},{"id":"gitlens.views.repositories:scm","isHidden":false},{"id":"gitlens.views.fileHistory:scm","isHidden":false},{"id":"gitlens.views.lineHistory:scm","isHidden":false},{"id":"gitlens.views.compare:scm","isHidden":false},{"id":"gitlens.views.search:scm","isHidden":false},{"id":"pr:scm","isHidden":false},{"id":"prStatus:scm","isHidden":false},{"id":"workbench.scm.repositories","isHidden":true},{"id":"gitlens.views.repositories","isHidden":true},{"id":"gitlens.views.commits","isHidden":false},{"id":"gitlens.views.fileHistory","isHidden":false},{"id":"gitlens.views.lineHistory","isHidden":true},{"id":"gitlens.views.branches","isHidden":true},{"id":"gitlens.views.remotes","isHidden":true},{"id":"gitlens.views.stashes","isHidden":true},{"id":"gitlens.views.tags","isHidden":true},{"id":"gitlens.views.contributors","isHidden":true},{"id":"gitlens.views.searchAndCompare","isHidden":true},{"id":"gitlens.views.worktrees","isHidden":true},{"id":"gitlens.views.commitDetails","isHidden":true},{"id":"workbench.scm.sync","isHidden":false},{"id":"workbench.scm.history","isHidden":false},{"id":"gitlens.views.scm.grouped","isHidden":false}]'
 workbench.sideBar.position: "0"
-workbench.sideBar.size: "309"
+workbench.sideBar.size: "283"
 workbench.statusBar.hidden: "false"
 workbench.statusbar.hidden: '["status.feedback","ms-vsliveshare.vsliveshare","vscode.json-language-features.status.json.resolveError","ms-python.vscode-pylance/python.analysis.typeCheckingMode","streetsidesoftware.code-spell-checker.spell
   checker status
@@ -645,7 +644,7 @@ workbench.view.search.state.hidden: '[{"id":"workbench.view.search","isHidden":f
 workbench.view.sync.state.hidden: '[{"id":"workbench.views.sync.conflicts","isHidden":false},{"id":"workbench.views.sync.remoteActivity","isHidden":false},{"id":"workbench.views.sync.machines","isHidden":false},{"id":"workbench.views.sync.localActivity","isHidden":false},{"id":"workbench.views.sync.troubleshoot","isHidden":false},{"id":"workbench.views.sync.externalActivity","isHidden":false}]'
 workbench.views.extensions.installed.size: "47"
 workbench.views.extensions.local.installed.size: "46"
-workbench.views.extensions.remote.installed.size: "46"
+workbench.views.extensions.remote.installed.size: "47"
 workbench.views.service.auxiliarybar.148df493-620f-4996-9cf5-4d7ff19a829a.state.hidden: '[{"id":"gitlens.views.commitDetails","isHidden":false}]'
 workbench.views.service.auxiliarybar.2cfe957e-b303-4d2d-b1f8-93eefe14d34e.state.hidden: '[{"id":"workbench.scm.history","isHidden":false}]'
 workbench.views.service.auxiliarybar.dec427e1-7b26-40c9-9f74-4701442f5703.state.hidden: '[{"id":"gitlens.views.commitDetails","isHidden":false}]'
