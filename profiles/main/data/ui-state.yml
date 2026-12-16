@@ -198,7 +198,7 @@ workbench.auxiliarybar.placeholderPanels: "[{\"id\":\"workbench.viewContainer.a\
 workbench.auxiliaryBar.size: "300"
 workbench.chat.hideMovedChatWelcomeView: "true"
 workbench.chat.hideWelcomeView: "true"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["yaml",true],["toml",true],["log",true],["properties",true],["ignore",true],["json",true],["plaintext",true],["diff",true],["python",true],["latex",true],["shellscript",true],["markdown",true]]'
+workbench.editor.languageDetectionOpenedLanguages.global: '[["yaml",true],["toml",true],["log",true],["properties",true],["ignore",true],["json",true],["plaintext",true],["diff",true],["markdown",true],["shellscript",true],["python",true],["latex",true]]'
 workbench.explorer.downloadPath: c:\Users\rjj\Downloads
 workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":true},{"id":"timeline","isHidden":true},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"cmake.projectStatus","isHidden":false},{"id":"cmake.outline","isHidden":false},{"id":"cmake.pinnedCommands","isHidden":false},{"id":"effectiveMetadata","isHidden":false},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"taskExplorer","isHidden":false},{"id":"codetour.tours","isHidden":false},{"id":"github-actions.current-branch","isHidden":false},{"id":"github-actions.workflows","isHidden":false},{"id":"github-actions.settings","isHidden":false},{"id":"github-actions.empty-view","isHidden":false},{"id":"extension.vsKubernetesExplorer","isHidden":false},{"id":"extension.vsKubernetesHelmRepoExplorer","isHidden":false},{"id":"kubernetes.cloudExplorer","isHidden":false},{"id":"pw.extension.locatorsView","isHidden":false},{"id":"rustDependencies","isHidden":true},{"id":"go.explorer","isHidden":false},{"id":"go.package.outline","isHidden":false}]'
 workbench.grid.size: '{"height":672,"width":1024}'
@@ -207,7 +207,7 @@ workbench.panel.alignment: center
 workbench.panel.chat.hidden: '[{"id":"workbench.panel.chat.view.copilot","isHidden":false}]'
 workbench.panel.chatEditing.hidden: '[{"id":"workbench.panel.chat.view.edits","isHidden":false}]'
 workbench.panel.chatSidebar.hidden: '[{"id":"workbench.panel.chat.view.copilot","isHidden":false}]'
-workbench.panel.lastNonMaximizedHeight: "277"
+workbench.panel.lastNonMaximizedHeight: "321"
 workbench.panel.lastNonMaximizedWidth: "300"
 workbench.panel.markers.hidden: '[{"id":"workbench.panel.markers.view","isHidden":false}]'
 workbench.panel.output.hidden: '[{"id":"workbench.panel.output","isHidden":false}]'
@@ -221,12 +221,12 @@ workbench.panel.placeholderPanels: '[{"id":"terminal","themeIcon":{"id":"termina
   Preview","isBuiltin":true,"views":[{"when":"refactorPreview.enabled"}]},{"id":"workbench.view.extension.playwrightContainer","name":"Playwright","isBuiltin":false},{"id":"workbench.view.extension.sqltoolsPanelContainer","name":"SQL
   Console","isBuiltin":false,"views":[{"when":"sqltools.consoleMessages.active"}]}]'
 workbench.panel.repl.hidden: '[{"id":"workbench.panel.repl.view","isHidden":false}]'
-workbench.panel.size: "435"
+workbench.panel.size: "321"
 workbench.processExplorerWindowState: '{"bounds":{"x":0,"y":0,"width":1135,"height":600}}'
 workbench.quickInput.viewState: '{"top":0.009345794392523364,"left":0.5257920273789415}'
 workbench.scm.views.state.hidden: '[{"id":"workbench.scm","isHidden":false},{"id":"gitlens.views.repositories:scm","isHidden":false},{"id":"gitlens.views.fileHistory:scm","isHidden":false},{"id":"gitlens.views.lineHistory:scm","isHidden":false},{"id":"gitlens.views.compare:scm","isHidden":false},{"id":"gitlens.views.search:scm","isHidden":false},{"id":"pr:scm","isHidden":false},{"id":"prStatus:scm","isHidden":false},{"id":"workbench.scm.repositories","isHidden":true},{"id":"gitlens.views.repositories","isHidden":true},{"id":"gitlens.views.commits","isHidden":false},{"id":"gitlens.views.fileHistory","isHidden":false},{"id":"gitlens.views.lineHistory","isHidden":true},{"id":"gitlens.views.branches","isHidden":true},{"id":"gitlens.views.remotes","isHidden":true},{"id":"gitlens.views.stashes","isHidden":true},{"id":"gitlens.views.tags","isHidden":true},{"id":"gitlens.views.contributors","isHidden":true},{"id":"gitlens.views.searchAndCompare","isHidden":true},{"id":"gitlens.views.worktrees","isHidden":true},{"id":"gitlens.views.commitDetails","isHidden":true},{"id":"workbench.scm.sync","isHidden":false},{"id":"workbench.scm.history","isHidden":false},{"id":"gitlens.views.scm.grouped","isHidden":false}]'
 workbench.sideBar.position: "0"
-workbench.sideBar.size: "282"
+workbench.sideBar.size: "292"
 workbench.statusBar.hidden: "false"
 workbench.statusbar.hidden: '["status.feedback","ms-vsliveshare.vsliveshare","vscode.json-language-features.status.json.resolveError","ms-python.vscode-pylance/python.analysis.typeCheckingMode","streetsidesoftware.code-spell-checker.spell
   checker status
@@ -297,7 +297,7 @@ workbench.view.search.state.hidden: '[{"id":"workbench.view.search","isHidden":f
 workbench.view.sync.state.hidden: '[{"id":"workbench.views.sync.conflicts","isHidden":false},{"id":"workbench.views.sync.remoteActivity","isHidden":false},{"id":"workbench.views.sync.machines","isHidden":false},{"id":"workbench.views.sync.localActivity","isHidden":false},{"id":"workbench.views.sync.troubleshoot","isHidden":false},{"id":"workbench.views.sync.externalActivity","isHidden":false}]'
 workbench.views.extensions.installed.size: "46"
 workbench.views.extensions.local.installed.size: "46"
-workbench.views.extensions.remote.installed.size: "51"
+workbench.views.extensions.remote.installed.size: "53"
 workbench.views.service.auxiliarybar.148df493-620f-4996-9cf5-4d7ff19a829a.state.hidden: '[{"id":"gitlens.views.commitDetails","isHidden":false}]'
 workbench.views.service.auxiliarybar.2cfe957e-b303-4d2d-b1f8-93eefe14d34e.state.hidden: '[{"id":"workbench.scm.history","isHidden":false}]'
 workbench.views.service.auxiliarybar.dec427e1-7b26-40c9-9f74-4701442f5703.state.hidden: '[{"id":"gitlens.views.commitDetails","isHidden":false}]'
