@@ -32,7 +32,8 @@ disabled:
   - id: dbaeumer.vscode-eslint
     uuid: 583b2b34-2c1e-4634-8c0b-0b82e283ea3a
   - id: James-Yu.latex-workshop
-    uuid: 00000000-0000-0000-0000-000000000000
+    uuid: 61d03280-3919-4dd1-bce1-178ca21fdeaf
+    version: 10.20.1
   - id: kleinicke.ply-visualizer
     uuid: 70bca0c3-2e69-4f1a-8016-b4c27f5ea1bb
   - id: lang2hong.githd
