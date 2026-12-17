@@ -84,7 +84,7 @@ disabled:
   - id: streetsidesoftware.code-spell-checker
     uuid: f6dbd813-b0a0-42c1-90ea-10dde9d925a7
   - id: streetsidesoftware.code-spell-checker-british-english
-    uuid: 0269cd55-b1cb-4b38-a522-40b6dee37ab5
+    uuid: 00000000-0000-0000-0000-000000000000
   - id: streetsidesoftware.code-spell-checker-medical-terms
     uuid: cbb05103-9ec4-4452-ac7d-a986ca83e978
   - id: streetsidesoftware.code-spell-checker-scientific-terms
